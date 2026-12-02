@@ -45,6 +45,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V30 · Time-Frequency Analysis, Wavelets, and Frames | 366–373 | B-08 edition with completed mathematical review | [Reading PDF, 266 pages](archive/v30/b08-audited-2026-12-02/V30-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v30/b08-audited-2026-12-02/README.md) |
 | V31 · Oscillatory Integrals and Microlocal Analysis | 374–385 | B-08 edition with completed mathematical review | [Reading PDF, 212 pages](archive/v31/b08-audited-2026-12-02/V31-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v31/b08-audited-2026-12-02/README.md) |
 | V32 · Nonlinear Functional Analysis | 386–393, provisional | B-08 edition with completed mathematical review | [Reading PDF, 158 pages](archive/v32/b08-audited-2026-12-02/V32-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v32/b08-audited-2026-12-02/README.md) |
+| V33 · Banach Space Geometry | 394–401 | B-08 edition with completed mathematical review | [Reading PDF, 169 pages](archive/v33/b08-audited-2026-12-02/V33-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v33/b08-audited-2026-12-02/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
