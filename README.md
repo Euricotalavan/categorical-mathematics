@@ -48,6 +48,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V33 · Banach Space Geometry | 394–401 | B-08 edition with completed mathematical review | [Reading PDF, 169 pages](archive/v33/b08-audited-2026-12-02/V33-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v33/b08-audited-2026-12-02/README.md) |
 | V34 · Scattering, Continuous Spectrum, and Resonances | 402–413 | B-08 edition with completed mathematical review | [Reading PDF, 229 pages](archive/v34/b08-audited-2026-12-02/V34-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v34/b08-audited-2026-12-02/README.md) |
 | V35 · C*-Algebras and Noncommutative Geometry | 414–425 | B-08 edition with completed mathematical review | [Reading PDF, 177 pages](archive/v35/b08-audited-2026-12-02/V35-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v35/b08-audited-2026-12-02/README.md) |
+| V36 · Von Neumann Algebras and Modular Theory | 426–437 | B-08 edition with completed mathematical review | [Reading PDF, 232 pages](archive/v36/b08-audited-2026-12-02/V36-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v36/b08-audited-2026-12-02/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
