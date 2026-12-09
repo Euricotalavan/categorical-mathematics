@@ -86,6 +86,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V71 · Algebraic Number Theory and Local Fields | 774–785 | B-08 edition with completed mathematical review | [Reading PDF, 165 pages](archive/v71/b08-audited-2026-12-10/V71-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v71/b08-audited-2026-12-10/README.md) |
 | V72 · Analytic Number Theory | 786–797 | B-08 edition with completed mathematical review | [Reading PDF, 161 pages](archive/v72/b08-audited-2026-12-10/V72-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v72/b08-audited-2026-12-10/README.md) |
 | V73 · Additive and Combinatorial Number Theory | 798–805 | B-08 edition with completed mathematical review | [Reading PDF, 115 pages](archive/v73/b08-audited-2026-12-10/V73-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v73/b08-audited-2026-12-10/README.md) |
+| V74 · Quadratic Forms, Lattices and Diophantine Methods | 806–817 | B-08 edition with completed mathematical review | [Reading PDF, 147 pages](archive/v74/b08-audited-2026-12-10/V74-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v74/b08-audited-2026-12-10/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
