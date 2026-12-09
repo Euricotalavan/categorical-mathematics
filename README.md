@@ -88,6 +88,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V73 · Additive and Combinatorial Number Theory | 798–805 | B-08 edition with completed mathematical review | [Reading PDF, 115 pages](archive/v73/b08-audited-2026-12-10/V73-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v73/b08-audited-2026-12-10/README.md) |
 | V74 · Quadratic Forms, Lattices and Diophantine Methods | 806–817 | B-08 edition with completed mathematical review | [Reading PDF, 147 pages](archive/v74/b08-audited-2026-12-10/V74-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v74/b08-audited-2026-12-10/README.md) |
 | V75 · Elliptic Curves and Arithmetic Geometry | 818–829 | B-08 edition with completed mathematical review | [Reading PDF, 145 pages](archive/v75/b08-audited-2026-12-10/V75-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v75/b08-audited-2026-12-10/README.md) |
+| V76 · Modular Forms and an Introduction to Automorphic Forms | 830–841 | B-08 edition with completed mathematical review | [Reading PDF, 120 pages](archive/v76/b08-audited-2026-12-10/V76-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v76/b08-audited-2026-12-10/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
