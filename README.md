@@ -82,6 +82,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V67 · Sheaves, Toposes, and Categorical Logic | 730–741 | B-08 edition with completed mathematical review | [Reading PDF, 165 pages](archive/v67/b08-audited-2026-12-09/V67-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v67/b08-audited-2026-12-09/README.md) |
 | V68 · Topological and Operator K-Theory | 742–753 | B-08 edition with completed mathematical review | [Reading PDF, 176 pages](archive/v68/b08-audited-2026-12-09/V68-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v68/b08-audited-2026-12-09/README.md) |
 | V69 · Algebraic K-Theory | 754–761 | B-08 edition with completed mathematical review | [Reading PDF, 121 pages](archive/v69/b08-audited-2026-12-09/V69-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v69/b08-audited-2026-12-09/README.md) |
+| V70 · Elementary and Computational Number Theory | 762–773 | B-08 edition with completed mathematical review | [Reading PDF, 161 pages](archive/v70/b08-audited-2026-12-09/V70-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v70/b08-audited-2026-12-09/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
