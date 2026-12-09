@@ -77,6 +77,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V62 · Order, Lattices, and Ordered Algebra | 681–689 | B-08 edition with completed mathematical review | [Reading PDF, 88 pages](archive/v62/b08-audited-2026-12-09/V62-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v62/b08-audited-2026-12-09/README.md) |
 | V63 · Domain Theory, Formal Languages, and Program Semantics | 690–701 | B-08 edition with completed mathematical review | [Reading PDF, 137 pages](archive/v63/b08-audited-2026-12-09/V63-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v63/b08-audited-2026-12-09/README.md) |
 | V64 · Homological Algebra and Derived Categories | 702–713 | B-08 edition with completed mathematical review | [Reading PDF, 149 pages](archive/v64/b08-audited-2026-12-09/V64-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v64/b08-audited-2026-12-09/README.md) |
+| V65 · Monoidal and Enriched Categories | 714–721 | B-08 edition with completed mathematical review | [Reading PDF, 101 pages](archive/v65/b08-audited-2026-12-09/V65-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v65/b08-audited-2026-12-09/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
