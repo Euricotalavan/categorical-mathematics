@@ -91,6 +91,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V76 · Modular Forms and an Introduction to Automorphic Forms | 830–841 | B-08 edition with completed mathematical review | [Reading PDF, 120 pages](archive/v76/b08-audited-2026-12-10/V76-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v76/b08-audited-2026-12-10/README.md) |
 | V77 · Commutative Algebra | 842–853 | B-08 edition with completed mathematical review | [Reading PDF, 134 pages](archive/v77/b08-audited-2026-12-10/V77-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v77/b08-audited-2026-12-10/README.md) |
 | V78 · Affine and Projective Geometry and Computational Algebra | 854–865 | B-08 edition with completed mathematical review | [Reading PDF, 152 pages](archive/v78/b08-audited-2026-12-10/V78-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v78/b08-audited-2026-12-10/README.md) |
+| V79 · Schemes, Sheaves, and Cohomology | 866–877 | B-08 edition with completed mathematical review | [Reading PDF, 151 pages](archive/v79/b08-audited-2026-12-10/V79-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v79/b08-audited-2026-12-10/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
