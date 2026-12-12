@@ -100,6 +100,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V100 · 結、鏈環與低維不變量 | 1090–1097 | B-08 edition with completed mathematical review | [Reading PDF, 352 pages](archive/v100/b08-audited-2026-12-13/V100-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v100/b08-audited-2026-12-13/README.md) |
 | V101 · 四維流形入口 | 1098–1105 | B-08 edition with completed mathematical review | [Reading PDF, 360 pages](archive/v101/b08-audited-2026-12-13/V101-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v101/b08-audited-2026-12-13/README.md) |
 | V102 · 幾何測度論 | 1106–1117 | B-08 edition with completed mathematical review | [Reading PDF, 489 pages](archive/v102/b08-audited-2026-12-13/V102-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v102/b08-audited-2026-12-13/README.md) |
+| V103 · 枚舉、偏序與代數組合 | 1118–1129 | B-08 edition with completed mathematical review | [Reading PDF, 501 pages](archive/v103/b08-audited-2026-12-13/V103-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v103/b08-audited-2026-12-13/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
