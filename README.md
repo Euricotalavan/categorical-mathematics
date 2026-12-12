@@ -97,6 +97,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V97 · 複與 Kähler 幾何 | 1054–1065 | B-08 edition with completed mathematical review | [Reading PDF, 600 pages](archive/v97/b08-audited-2026-12-12/V97-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v97/b08-audited-2026-12-12/README.md) |
 | V98 · 整體分析與指標理論 | 1066–1077 | B-08 edition with completed mathematical review | [Reading PDF, 567 pages](archive/v98/b08-audited-2026-12-12/V98-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v98/b08-audited-2026-12-12/README.md) |
 | V99 · 曲面與三維流形 | 1078–1089 | B-08 edition with completed mathematical review | [Reading PDF, 535 pages](archive/v99/b08-audited-2026-12-12/V99-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v99/b08-audited-2026-12-12/README.md) |
+| V100 · 結、鏈環與低維不變量 | 1090–1097 | B-08 edition with completed mathematical review | [Reading PDF, 352 pages](archive/v100/b08-audited-2026-12-13/V100-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v100/b08-audited-2026-12-13/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
