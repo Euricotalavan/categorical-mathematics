@@ -105,6 +105,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V105 · 擬陣、設計與有限幾何 | 1142–1149 | B-08 edition with completed mathematical review | [Reading PDF, 334 pages](archive/v105/b08-audited-2026-12-13/V105-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v105/b08-audited-2026-12-13/README.md) |
 | V106 · 機率組合與譜圖論 | 1150–1161 | B-08 edition with completed mathematical review | [Reading PDF, 547 pages](archive/v106/b08-audited-2026-12-13/V106-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v106/b08-audited-2026-12-13/README.md) |
 | V107 · 有限代數與約束滿足 | 1162–1169 | B-08 edition with completed mathematical review | [Reading PDF, 357 pages](archive/v107/b08-audited-2026-12-13/V107-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v107/b08-audited-2026-12-13/README.md) |
+| V108 · 組合拓撲 | 1170–1177 | B-08 edition with completed mathematical review | [Reading PDF, 368 pages](archive/v108/b08-audited-2026-12-13/V108-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v108/b08-audited-2026-12-13/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
