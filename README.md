@@ -110,6 +110,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V110 · 鞅與隨機過程 | 1190–1197 | B-08 edition with completed mathematical review | [Reading PDF, 401 pages](archive/v110/b08-audited-2026-12-13/V110-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v110/b08-audited-2026-12-13/README.md) |
 | V111 · 隨機分析與隨機微分方程 | 1198–1209 | B-08 edition with completed mathematical review | [Reading PDF, 588 pages](archive/v111/b08-audited-2026-12-13/V111-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v111/b08-audited-2026-12-13/README.md) |
 | V112 · 大偏差與集中 | 1210–1217 | B-08 edition with completed mathematical review | [Reading PDF, 407 pages](archive/v112/b08-audited-2026-12-14/V112-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v112/b08-audited-2026-12-14/README.md) |
+| V113 · 隨機矩陣與隨機譜 | 1218–1225 | B-08 edition with completed mathematical review | [Reading PDF, 422 pages](archive/v113/b08-audited-2026-12-14/V113-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v113/b08-audited-2026-12-14/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
