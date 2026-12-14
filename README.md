@@ -120,6 +120,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V120 · 時間序列與相依資料 | 1282–1289 | B-08 published edition (audited r2) | [Reading PDF, 454 pages](archive/v120/b08-audited-2026-12-14/V120-Warm-Reading.pdf) · [Print PDF](archive/v120/b08-audited-2026-12-14/V120-White-Print.pdf) · [LaTeX and checksums](archive/v120/b08-audited-2026-12-14/README.md) |
 | V121 · 數值分析與數值代數 | 1290–1301 | B-08 published edition (audited r2) | [Reading PDF, 630 pages](archive/v121/b08-audited-2026-12-14/V121-Warm-Reading.pdf) · [Print PDF](archive/v121/b08-audited-2026-12-14/V121-White-Print.pdf) · [LaTeX and checksums](archive/v121/b08-audited-2026-12-14/README.md) |
 | V122 · 微分方程數值方法 | 1302–1313 | B-08 published edition (audited r3) | [Reading PDF, 641 pages](archive/v122/b08-audited-2026-12-14/V122-Warm-Reading.pdf) · [Print PDF](archive/v122/b08-audited-2026-12-14/V122-White-Print.pdf) · [LaTeX and checksums](archive/v122/b08-audited-2026-12-14/README.md) |
+| V123 · 隨機數值與不確定性 | 1314–1321 | B-08 published edition (audited r2) | [Reading PDF, 427 pages](archive/v123/b08-audited-2026-12-14/V123-Warm-Reading.pdf) · [Print PDF](archive/v123/b08-audited-2026-12-14/V123-White-Print.pdf) · [LaTeX and checksums](archive/v123/b08-audited-2026-12-14/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
