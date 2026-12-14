@@ -118,6 +118,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V118 · 高維統計與學習理論 | 1262–1273 | B-08 edition with completed mathematical review | [Reading PDF, 647 pages](archive/v118/b08-audited-2026-12-14/V118-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v118/b08-audited-2026-12-14/README.md) |
 | V119 · 因果推論與實驗設計 | 1274–1281 | B-08 published edition (audited r2) | [Reading PDF, 438 pages](archive/v119/b08-audited-2026-12-14/V119-Warm-Reading.pdf) · [Print PDF](archive/v119/b08-audited-2026-12-14/V119-White-Print.pdf) · [LaTeX and checksums](archive/v119/b08-audited-2026-12-14/README.md) |
 | V120 · 時間序列與相依資料 | 1282–1289 | B-08 published edition (audited r2) | [Reading PDF, 454 pages](archive/v120/b08-audited-2026-12-14/V120-Warm-Reading.pdf) · [Print PDF](archive/v120/b08-audited-2026-12-14/V120-White-Print.pdf) · [LaTeX and checksums](archive/v120/b08-audited-2026-12-14/README.md) |
+| V121 · 數值分析與數值代數 | 1290–1301 | B-08 published edition (audited r2) | [Reading PDF, 630 pages](archive/v121/b08-audited-2026-12-14/V121-Warm-Reading.pdf) · [Print PDF](archive/v121/b08-audited-2026-12-14/V121-White-Print.pdf) · [LaTeX and checksums](archive/v121/b08-audited-2026-12-14/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
