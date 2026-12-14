@@ -116,6 +116,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V116 · 數理統計 | 1242–1253 | B-08 edition with completed mathematical review | [Reading PDF, 631 pages](archive/v116/b08-audited-2026-12-14/V116-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v116/b08-audited-2026-12-14/README.md) |
 | V117 · Bayesian 與非參數統計 | 1254–1261 | B-08 edition with completed mathematical review | [Reading PDF, 446 pages](archive/v117/b08-audited-2026-12-14/V117-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v117/b08-audited-2026-12-14/README.md) |
 | V118 · 高維統計與學習理論 | 1262–1273 | B-08 edition with completed mathematical review | [Reading PDF, 647 pages](archive/v118/b08-audited-2026-12-14/V118-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v118/b08-audited-2026-12-14/README.md) |
+| V119 · 因果推論與實驗設計 | 1274–1281 | B-08 published edition (audited r2) | [Reading PDF, 438 pages](archive/v119/b08-audited-2026-12-14/V119-Warm-Reading.pdf) · [Print PDF](archive/v119/b08-audited-2026-12-14/V119-White-Print.pdf) · [LaTeX and checksums](archive/v119/b08-audited-2026-12-14/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
