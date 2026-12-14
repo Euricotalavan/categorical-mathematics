@@ -114,6 +114,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V114 · 點過程與隨機幾何 | 1226–1233 | B-08 edition with completed mathematical review | [Reading PDF, 415 pages](archive/v114/b08-audited-2026-12-14/V114-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v114/b08-audited-2026-12-14/README.md) |
 | V115 · 粗糙路徑與低正則隨機分析 | 1234–1241 | B-08 edition with completed mathematical review | [Reading PDF, 422 pages](archive/v115/b08-audited-2026-12-14/V115-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v115/b08-audited-2026-12-14/README.md) |
 | V116 · 數理統計 | 1242–1253 | B-08 edition with completed mathematical review | [Reading PDF, 631 pages](archive/v116/b08-audited-2026-12-14/V116-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v116/b08-audited-2026-12-14/README.md) |
+| V117 · Bayesian 與非參數統計 | 1254–1261 | B-08 edition with completed mathematical review | [Reading PDF, 446 pages](archive/v117/b08-audited-2026-12-14/V117-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v117/b08-audited-2026-12-14/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
