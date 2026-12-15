@@ -129,6 +129,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V129 · 系統與控制 | 1374–1381 | B-08 published edition (audited r3) | [Reading PDF, 211 pages](archive/v129/b08-audited-2026-12-15/V129-Warm-Reading.pdf) · [Print PDF](archive/v129/b08-audited-2026-12-15/V129-White-Print.pdf) · [LaTeX and checksums](archive/v129/b08-audited-2026-12-15/README.md) |
 | V130 · 魯棒、隨機與分布式控制 | 1382–1393 | B-08 published edition (audited r3) | [Reading PDF, 227 pages](archive/v130/b08-audited-2026-12-15/V130-Warm-Reading.pdf) · [Print PDF](archive/v130/b08-audited-2026-12-15/V130-White-Print.pdf) · [LaTeX and checksums](archive/v130/b08-audited-2026-12-15/README.md) |
 | V131 · 資訊理論 | 1394–1401 | B-08 published edition (audited r2) | [Reading PDF, 191 pages](archive/v131/b08-audited-2026-12-15/V131-Warm-Reading.pdf) · [Print PDF](archive/v131/b08-audited-2026-12-15/V131-White-Print.pdf) · [LaTeX and checksums](archive/v131/b08-audited-2026-12-15/README.md) |
+| V132 · 編碼、密碼與通信數學 | 1402–1413 | B-08 published edition (audited r2) | [Reading PDF, 195 pages](archive/v132/b08-audited-2026-12-15/V132-Warm-Reading.pdf) · [Print PDF](archive/v132/b08-audited-2026-12-15/V132-White-Print.pdf) · [LaTeX and checksums](archive/v132/b08-audited-2026-12-15/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
