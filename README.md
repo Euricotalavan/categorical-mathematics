@@ -131,6 +131,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V131 · 資訊理論 | 1394–1401 | B-08 published edition (audited r2) | [Reading PDF, 191 pages](archive/v131/b08-audited-2026-12-15/V131-Warm-Reading.pdf) · [Print PDF](archive/v131/b08-audited-2026-12-15/V131-White-Print.pdf) · [LaTeX and checksums](archive/v131/b08-audited-2026-12-15/README.md) |
 | V132 · 編碼、密碼與通信數學 | 1402–1413 | B-08 published edition (audited r2) | [Reading PDF, 195 pages](archive/v132/b08-audited-2026-12-15/V132-Warm-Reading.pdf) · [Print PDF](archive/v132/b08-audited-2026-12-15/V132-White-Print.pdf) · [LaTeX and checksums](archive/v132/b08-audited-2026-12-15/README.md) |
 | V133 · 訊號、電路與網路系統 | 1414–1421 | B-08 published edition (audited r3) | [Reading PDF, 248 pages](archive/v133/b08-audited-2026-12-16/V133-Warm-Reading.pdf) · [Print PDF](archive/v133/b08-audited-2026-12-16/V133-White-Print.pdf) · [LaTeX and checksums](archive/v133/b08-audited-2026-12-16/README.md) |
+| V134 · 量子資訊 | 1422–1429 | B-08 published edition (audited r3) | [Reading PDF, 191 pages](archive/v134/b08-audited-2026-12-16/V134-Warm-Reading.pdf) · [Print PDF](archive/v134/b08-audited-2026-12-16/V134-White-Print.pdf) · [LaTeX and checksums](archive/v134/b08-audited-2026-12-16/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
