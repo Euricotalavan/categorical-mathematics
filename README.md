@@ -126,6 +126,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V126 · 計算幾何 | 1342–1349 | B-08 published edition (audited r2) | [Reading PDF, 392 pages](archive/v126/b08-audited-2026-12-15/V126-Warm-Reading.pdf) · [Print PDF](archive/v126/b08-audited-2026-12-15/V126-White-Print.pdf) · [LaTeX and checksums](archive/v126/b08-audited-2026-12-15/README.md) |
 | V127 · 凸與非線性最佳化 | 1350–1361 | B-08 published edition (audited r3) | [Reading PDF, 405 pages](archive/v127/b08-audited-2026-12-15/V127-Warm-Reading.pdf) · [Print PDF](archive/v127/b08-audited-2026-12-15/V127-White-Print.pdf) · [LaTeX and checksums](archive/v127/b08-audited-2026-12-15/README.md) |
 | V128 · 運籌、離散最佳化與網路 | 1362–1373 | B-08 published edition (audited r4) | [Reading PDF, 360 pages](archive/v128/b08-audited-2026-12-15/V128-Warm-Reading.pdf) · [Print PDF](archive/v128/b08-audited-2026-12-15/V128-White-Print.pdf) · [LaTeX and checksums](archive/v128/b08-audited-2026-12-15/README.md) |
+| V129 · 系統與控制 | 1374–1381 | B-08 published edition (audited r3) | [Reading PDF, 211 pages](archive/v129/b08-audited-2026-12-15/V129-Warm-Reading.pdf) · [Print PDF](archive/v129/b08-audited-2026-12-15/V129-White-Print.pdf) · [LaTeX and checksums](archive/v129/b08-audited-2026-12-15/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
