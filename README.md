@@ -146,6 +146,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V146 · 天體力學與天體流體 | 1542–1549 | B-08 published edition (audited r4) | [Reading PDF, 267 pages](archive/v146/b08-audited-2026-12-17/V146-Warm-Reading.pdf) · [Print PDF](archive/v146/b08-audited-2026-12-17/V146-White-Print.pdf) · [LaTeX and checksums](archive/v146/b08-audited-2026-12-17/README.md) |
 | V147 · 地球系統與地球物理模型 | 1550–1561 | B-08 published edition (audited r3) | [Reading PDF, 355 pages](archive/v147/b08-audited-2026-12-17/V147-Warm-Reading.pdf) · [Print PDF](archive/v147/b08-audited-2026-12-17/V147-White-Print.pdf) · [LaTeX and checksums](archive/v147/b08-audited-2026-12-17/README.md) |
 | V148 · 數理經濟與社會選擇 | 1562–1569 | B-08 published edition (audited r2) | [Reading PDF, 278 pages](archive/v148/b08-audited-2026-12-17/V148-Warm-Reading.pdf) · [Print PDF](archive/v148/b08-audited-2026-12-17/V148-White-Print.pdf) · [LaTeX and checksums](archive/v148/b08-audited-2026-12-17/README.md) |
+| V149 · 賽局與機制設計 | 1570–1577 | B-08 published edition (audited r1) | [Reading PDF, 314 pages](archive/v149/b08-audited-2026-12-17/V149-Warm-Reading.pdf) · [Print PDF](archive/v149/b08-audited-2026-12-17/V149-White-Print.pdf) · [LaTeX and checksums](archive/v149/b08-audited-2026-12-17/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
