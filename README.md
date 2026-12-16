@@ -134,6 +134,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V134 · 量子資訊 | 1422–1429 | B-08 published edition (audited r3) | [Reading PDF, 191 pages](archive/v134/b08-audited-2026-12-16/V134-Warm-Reading.pdf) · [Print PDF](archive/v134/b08-audited-2026-12-16/V134-White-Print.pdf) · [LaTeX and checksums](archive/v134/b08-audited-2026-12-16/README.md) |
 | V135 · 經典與幾何力學 | 1430–1441 | B-08 published edition (audited r2) | [Reading PDF, 253 pages](archive/v135/b08-audited-2026-12-16/V135-Warm-Reading.pdf) · [Print PDF](archive/v135/b08-audited-2026-12-16/V135-White-Print.pdf) · [LaTeX and checksums](archive/v135/b08-audited-2026-12-16/README.md) |
 | V136 · 可積系統 | 1442–1449 | B-08 published edition (audited r3) | [Reading PDF, 163 pages](archive/v136/b08-audited-2026-12-16/V136-Warm-Reading.pdf) · [Print PDF](archive/v136/b08-audited-2026-12-16/V136-White-Print.pdf) · [LaTeX and checksums](archive/v136/b08-audited-2026-12-16/README.md) |
+| V137 · 連續介質與彈性 | 1450–1461 | B-08 published edition (audited r3) | [Reading PDF, 360 pages](archive/v137/b08-audited-2026-12-16/V137-Warm-Reading.pdf) · [Print PDF](archive/v137/b08-audited-2026-12-16/V137-White-Print.pdf) · [LaTeX and checksums](archive/v137/b08-audited-2026-12-16/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
