@@ -136,6 +136,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V136 · 可積系統 | 1442–1449 | B-08 published edition (audited r3) | [Reading PDF, 163 pages](archive/v136/b08-audited-2026-12-16/V136-Warm-Reading.pdf) · [Print PDF](archive/v136/b08-audited-2026-12-16/V136-White-Print.pdf) · [LaTeX and checksums](archive/v136/b08-audited-2026-12-16/README.md) |
 | V137 · 連續介質與彈性 | 1450–1461 | B-08 published edition (audited r3) | [Reading PDF, 360 pages](archive/v137/b08-audited-2026-12-16/V137-Warm-Reading.pdf) · [Print PDF](archive/v137/b08-audited-2026-12-16/V137-White-Print.pdf) · [LaTeX and checksums](archive/v137/b08-audited-2026-12-16/README.md) |
 | V138 · 流體數學 | 1462–1473 | B-08 published edition (audited r3) | [Reading PDF, 244 pages](archive/v138/b08-audited-2026-12-16/V138-Warm-Reading.pdf) · [Print PDF](archive/v138/b08-audited-2026-12-16/V138-White-Print.pdf) · [LaTeX and checksums](archive/v138/b08-audited-2026-12-16/README.md) |
+| V139 · 電磁、波動與幾何光學 | 1474–1481 | B-08 published edition (audited r3) | [Reading PDF, 215 pages](archive/v139/b08-audited-2026-12-16/V139-Warm-Reading.pdf) · [Print PDF](archive/v139/b08-audited-2026-12-16/V139-White-Print.pdf) · [LaTeX and checksums](archive/v139/b08-audited-2026-12-16/README.md) |
 
 The [V0–V2 edition index](archive/v0-v2/readflow-editorial-v8-2026-11-19/README.md) contains print PDFs, shared buildable LaTeX, and checksums. V0–V3 retain their candidate status and pending independent whole-volume review. V4's chapter numbering awaits the final numbering of V3.
 
