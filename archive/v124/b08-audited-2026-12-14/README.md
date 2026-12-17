@@ -1,10 +1,17 @@
-# V124《可計算分析與認證科學計算》
+# V124｜可計算分析與認證科學計算
 
-第 1322–1329 章，75 題（題目、提示、詳解）及 18 幅圖。暖色閱讀版和白紙列印版都是完整版，各 414 頁。
+第 1322–1329 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀版 PDF](V124-Warm-Reading.pdf)
-- [白紙列印版 PDF](V124-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V124-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：485 頁。[暖底閱讀版](V124-Warm-Reading.pdf) · [白底列印版](V124-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V124-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-獨立排版與數學複審均通過。修訂更正區間覆蓋掃描的起段、二進位精度例及機率相乘的條件，並釐清顯示取整對誤差的影響。75 道題面不變；所有驗算所需的數學資料都在書中。LaTeX 不含第三方參考書或內部審查資料。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
+
+### 原修訂版對照
+
+PDF 頁次（原版 → 修復版）：區間覆蓋掃描的起段 172 → 201；二進位精度例 163 → 190；機率相乘的條件 361 → 421；顯示取整／誤差界 258／260 → 301／303。
+
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v124/b08-audited-2026-12-14/README.md)。
