@@ -1,12 +1,11 @@
-# MathForge V85｜代數拓撲
+# V85｜代數拓撲
 
-**第 930–941 章 · r2 · 雙版各 224 頁 · 180 × 252 mm**
+第 930–941 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-從基本群和覆蓋空間起步，經過 CW 複形、同調與上同調，最後用杯積、帽積與 Alexander 對偶來判斷哪些空間能嵌入、哪些補空間看得出差異。96 道章題、6 道整合專題和 5 道評量，共 **107 題**，每題均附提示與完整解答。
+- 中文：247 頁。[暖底閱讀版](V85-Warm-Reading.pdf) · [白底列印版](V85-White-Print.pdf)
+- English: 298 pages. [Warm reading](V85-ReadFlow-R1-English-Warm.pdf) · [White print](V85-ReadFlow-R1-English-Print.pdf)
+- [歷史 B08 原始碼](V85-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-- [暖底閱讀版 PDF](V85-Warm-Reading.pdf)
-- [白底列印版 PDF](V85-White-Print.pdf)
-- [可編 LaTeX 原始碼 ZIP](V85-Editable-LaTeX.zip)
-- [SHA-256 校驗清單](SHA256SUMS)
-
-兩版內容、頁碼及跳轉相同。可從目次跳章，也能在題目、提示與解答之間往返。原始碼內有字型需求和 XeLaTeX 編譯指引；不附引用書籍的檔案、圖版或掃描。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
