@@ -1,10 +1,11 @@
 # V98｜整體分析與指標理論
 
-第 1066–1077 章。暖底閱讀版、白底列印版各 567 頁；107 題、26 圖。
+第 1066–1077 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖底閱讀 PDF](V98-Warm-Reading.pdf)
-- [白底列印 PDF](V98-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V98-Editable-LaTeX.zip)
-- [SHA-256 檢查碼](SHA256SUMS)
+- 中文：550 頁。[暖底閱讀版](V98-Warm-Reading.pdf) · [白底列印版](V98-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V98-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-本版完成獨立版面及數學複核。題面不變的 106 題沿用原獨立解；改動的一題另由未讀稿件的審查者獨立重解。發行版從封存 LaTeX 在各自的空目錄重編，暖白 PDF 均與審過的版本逐位元一致。原始碼包內含重編說明，不含第三方參考書原檔。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
