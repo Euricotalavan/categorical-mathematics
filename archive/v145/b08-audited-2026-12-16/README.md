@@ -1,10 +1,11 @@
-# V145 · Lorentz 幾何與相對論
+# V145 Lorentz 幾何與相對論 · ReadFlow R1
 
-第 1530–1541 章。暖底閱讀與白底列印完整版各 363 頁；源碼可離線編出各 240 頁純讀版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 363 頁。
 
-- [暖底閱讀 PDF](V145-Lorentz-Geometry-and-Relativity-Reading.pdf)
-- [白底列印 PDF](V145-Lorentz-Geometry-and-Relativity-Print.pdf)
-- [可編輯 LaTeX 原碼](V145-Lorentz-Geometry-and-Relativity-LaTeX.zip)
+- [V145-Lorentz-Geometry-and-Relativity-Reading.pdf](V145-Lorentz-Geometry-and-Relativity-Reading.pdf)
+- [V145-Lorentz-Geometry-and-Relativity-Print.pdf](V145-Lorentz-Geometry-and-Relativity-Print.pdf)
 - [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V145-Lorentz-Geometry-and-Relativity-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-收錄 107 題。此版已完成排版、離線重編與數學獨立複核；Q086、Q107 補明觀察者和參照框，重盲驗證其餘題文不變。原始碼不含參考書原檔，出處見書中連結。
+第 1530–1541 章。保留 26 幅原圖及原勘誤，核對 577 個具名定位、921 個內部跳轉和 140 個原有外部來源位置；本分支不修改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v145/b08-audited-2026-12-16/README.md)
