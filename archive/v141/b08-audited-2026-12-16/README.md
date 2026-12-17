@@ -1,10 +1,11 @@
-# V141 · 量子力學的數學結構
+# V141 量子力學的數學結構 · ReadFlow R1
 
-數學套書第 1490–1501 章，B-08 驗收版（r4），2026-12-16。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 393 頁。
 
-- [暖底閱讀版（387 頁）](V141-Warm-Reading.pdf)
-- [白底列印版（387 頁）](V141-White-Print.pdf)
-- [可編輯 LaTeX](V141-Editable-LaTeX.zip)，含暖／白純正文與完整版重建方式
-- [SHA-256 校驗值](SHA256SUMS)
+- [V141-Full-Warm.pdf](V141-Full-Warm.pdf)
+- [V141-Full-White.pdf](V141-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V141-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-全卷 12 章、107 題、26 圖。來源列在書末；封包不含參考書全文、掃描或字型。
+保留 12 章、107 題四層、26 幅圖和正式版既有修訂。Q099 的對稱截斷強度條件與評分說明可在新實頁 366 核對。此兩份是完整卷原版 ReadFlow R1 重排，不另改數學。歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v141/b08-audited-2026-12-16/README.md)
