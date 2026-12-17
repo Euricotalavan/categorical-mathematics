@@ -1,10 +1,11 @@
-# V144 · 經典場論與規範幾何
+# V144 經典場論與規範幾何 · ReadFlow R1
 
-第 1522–1529 章。暖底閱讀與白底列印完整版各 264 頁；源碼可離線編出各 170 頁純讀版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 267 頁。
 
-- [暖底閱讀 PDF](V144-Warm-Reading.pdf)
-- [白底列印 PDF](V144-White-Print.pdf)
-- [可編輯 LaTeX 原碼](V144-LaTeX.zip)
+- [V144-Warm-Reading.pdf](V144-Warm-Reading.pdf)
+- [V144-White-Print.pdf](V144-White-Print.pdf)
 - [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V144-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-收錄 76 題與卷末研習及評量。此版已完成排版、離線重編和數學獨立複核；更正了 Hamiltonian 的邊界項、兩道題的解讀與配分，以及 Fourier 波數配對。原始碼不含參考書原檔，出處見書中連結。
+第 1522–1529 章。暖底與白底保留 18 幅向量圖，核對 566 個原有具名定位、2,125 個內部跳轉和 61 個原有外部來源位置。本分支不修改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v144/b08-audited-2026-12-16/README.md)
