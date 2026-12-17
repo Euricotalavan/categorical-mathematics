@@ -1,10 +1,11 @@
 # V107｜有限代數與約束滿足
 
-第 1162–1169 章。閱讀版與白紙版各 357 頁；全卷 75 題、18 幅圖。
+第 1162–1169 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀 PDF](V107-Warm-Reading.pdf)
-- [白紙列印 PDF](V107-White-Print.pdf)
-- [可重編 LaTeX](V107-Editable-LaTeX.zip)
-- [SHA-256 校驗值](SHA256SUMS)
+- 中文：389 頁。[暖底閱讀版](V107-Warm-Reading.pdf) · [白底列印版](V107-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V107-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-B-06 獨立排版複核與 B-07 獨立數學複核均通過。修訂版修正五個習題標題；五題重新盲解，其餘 70 題沿用未受改動的盲解證據。B-08 從封存 LaTeX 在乾淨工作目錄重建，雙版本 PDF 的 SHA-256 與封存版一致。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
