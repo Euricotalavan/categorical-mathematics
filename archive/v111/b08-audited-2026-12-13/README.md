@@ -1,10 +1,11 @@
-# V111《隨機分析與隨機微分方程》
+# V111｜隨機分析與隨機微分方程
 
-第 1198–1209 章，107 題（題目、提示、詳解），26 幅圖。暖色與白紙兩份完整版各 588 頁。
+第 1198–1209 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀版 PDF](V111-Warm-Reading.pdf)
-- [白紙列印版 PDF](V111-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V111-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：683 頁。[暖底閱讀版](V111-Warm-Reading.pdf) · [白底列印版](V111-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V111-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-正文修正七處端點條件與機率量詞，並釐清四處表述；修訂版通過獨立版面與數學複審。107 份盲解均在閱覽作者解答前完成；修訂版題面未變，複審沿用原盲解，未重做盲解。兩份 PDF 由附上的 LaTeX 重編，與通過審查的 PDF 逐位元一致。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
