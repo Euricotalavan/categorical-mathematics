@@ -1,9 +1,11 @@
-# V139｜電磁、波動與幾何光學
+# V139 電磁、波動與幾何光學 · ReadFlow R1
 
-數學套書第 1474–1481 章，B-08 驗收版（r3），2026-12-16。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 216 頁。
 
-- [暖底閱讀版](V139-Warm-Reading.pdf) · [白底列印版](V139-White-Print.pdf)（各 215 頁）
-- [可編輯 LaTeX](V139-Editable-LaTeX.zip) · [SHA-256 校驗表](SHA256SUMS)
-- 32 節、40 個證點、76 題四層、18 幅原繪圖，純正文可由 LaTeX 另編（147 頁）。
+- [V139-Full-Warm.pdf](V139-Full-Warm.pdf)
+- [V139-Full-White.pdf](V139-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V139-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-同一封件通過獨立排版與獨立數學驗收，從乾淨解壓目錄重編四版均與封件逐位一致。完整正文與圖題已交；全版 215 頁，較工作下緣 226 頁少 11 頁，不以加頁填補。ZIP 不附參考書原件。
+保留原 8 章、32 節、40 個證點、76 題四層、18 幅原圖與原有補讀。此兩份為完整卷恢復原版 ReadFlow R1，未改寫數學。歷史 LaTeX 封包含的是原發行版來源，不附參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v139/b08-audited-2026-12-16/README.md)
