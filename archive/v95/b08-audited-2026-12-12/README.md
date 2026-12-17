@@ -1,20 +1,11 @@
-# V95《幾何變分與幾何分析》
+# V95｜幾何變分與幾何分析
 
-第 1030–1041 章。暖底閱讀與白底列印兩版各 440 頁，含 107 題與 26 張向量圖。
+第 1030–1041 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖底閱讀 PDF](V95-Warm-Reading.pdf)
-- [白底列印 PDF](V95-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V95-Editable-LaTeX.zip)
-- [SHA-256 校驗表](SHA256SUMS)
+- 中文：514 頁。[暖底閱讀版](V95-Warm-Reading.pdf) · [白底列印版](V95-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V95-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-正式兩版均經獨立排版及數學終審。原始碼不含第三方參考書、字型或私人審查資料。
-
-## 編譯
-
-解壓縮原始碼。在解壓目錄的 `fonts/` 放入 Noto Serif CJK TC 與 Noto Sans CJK TC 的 Regular、Bold OTF（檔名依 `bookstyle.sty`）；並安裝 Latin Modern Math 及 TeX Live 的 XeLaTeX、TikZ 等套件。新增 `driver.tex`：
-
-```tex
-\def\VEdition{warm}\def\VView{full}\input{main.tex}
-```
-
-白底用 `white` 代替 `warm`。編譯 `driver.tex` 三次以穩定交叉連結。字型、工具版本和時間設定不同時，重編 PDF 的位元組可能與發行版不同。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
