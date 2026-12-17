@@ -1,9 +1,11 @@
-# V140｜熱力學與傳熱
+# V140 熱力學與傳熱 · ReadFlow R1
 
-數學套書第 1482–1489 章，B-08 驗收版（r3），2026-12-16。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 255 頁。
 
-- [暖底閱讀版](V140-Warm-Reading.pdf) · [白底列印版](V140-White-Print.pdf)（各 249 頁）
-- [可編輯 LaTeX](V140-Editable-LaTeX.zip) · [SHA-256 校驗表](SHA256SUMS)
-- 32 節、40 個證點、76 題四層、18 幅原繪圖；可另從 LaTeX 編出 157 頁純正文。
+- [V140-Full-Warm.pdf](V140-Full-Warm.pdf)
+- [V140-Full-White.pdf](V140-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V140-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-同版通過獨立排版與數學驗收。核對欄以題面要求為準，等價解法同分，題外延伸不另扣分。來源書檔未附入 ZIP。
+保留第 1482–1489 章、原圖、原習題分層和正式版評分說明。此兩份是完整卷的原版 ReadFlow R1 重排，不另改數學。歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v140/b08-audited-2026-12-16/README.md)
