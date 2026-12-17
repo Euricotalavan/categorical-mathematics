@@ -1,10 +1,13 @@
-# V105｜擬陣、設計與有限幾何
+# V105 擬陣、設計與有限幾何／Matroids, Designs, and Finite Geometry · ReadFlow R1
 
-第 1142–1149 章。暖底閱讀版與白底列印版各 334 頁，收錄 75 題與 18 張原創向量圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 333 頁。英文版暖底、白底各 402 頁。
 
-- [暖底閱讀 PDF](V105-Warm-Reading.pdf)
-- [白底列印 PDF](V105-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V105-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V105-Warm-Reading.pdf](V105-Warm-Reading.pdf)
+- [V105-White-Print.pdf](V105-White-Print.pdf)
+- [V105-English-Warm-Reading.pdf](V105-English-Warm-Reading.pdf)
+- [V105-English-White-Print.pdf](V105-English-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V105-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本卷通過獨立排版與數學審查。數學審核者先獨立解完 75 題，再核對教材。修正版補齊第 1144、1145 章的首次引用與先備條件；題面與題圖未變，複核沿用原盲解。兩份正式 PDF 由封存原始碼在空目錄分別重編，與通過審查的版本逐位元一致。原始碼附重編說明，不含第三方參考書原檔。
+第 1142–1149 章，75 組題目／提示／詳解和 18 幅原圖。英文四種讀者導覽索引／題目／提示／詳解俱全，已核雙版各 1,362 個內部跳轉；保留中文版 333 頁與修正後的卷號。原刊已完成獨立排版和數學審查，審查者先獨立解完 75 題。原刊修正的是第 1144、1145 章的首次引用及先備條件，題面與題圖未改；當時複核沿用原獨立解題。本次只翻譯並恢復原版 ReadFlow R1，沒有改數學；歷史原始碼 ZIP 原樣留存，不宣稱可重編新版。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v105/b08-audited-2026-12-13/README.md)
