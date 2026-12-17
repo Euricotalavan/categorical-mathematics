@@ -1,10 +1,11 @@
 # V109｜機率論
 
-第 1178–1189 章。閱讀版與白紙版各 583 頁，107 題、26 幅圖。
+第 1178–1189 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀 PDF](V109-Warm-Reading.pdf)
-- [白紙列印 PDF](V109-White-Print.pdf)
-- [可重編 LaTeX](V109-Editable-LaTeX.zip)
-- [SHA-256 校驗值](SHA256SUMS)
+- 中文：667 頁。[暖底閱讀版](V109-Warm-Reading.pdf) · [白底列印版](V109-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V109-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-獨立排版與數學審查均已通過。修訂三個圖中的空心端點，以及末章的零分母情形和變異數極限條件。107 題題面未改，沿用原獨立盲解。B-08 從封存 LaTeX 在乾淨目錄重編，兩版 PDF 校驗值皆一致。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
