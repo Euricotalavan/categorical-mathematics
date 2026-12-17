@@ -1,10 +1,11 @@
-# V137 · 連續介質與彈性
+# V137 連續介質與彈性 · ReadFlow R1
 
-第 1450–1461 章。暖色閱讀與白紙列印版各 360 頁，收錄 107 題與 26 幅圖。LaTeX 可重建兩種完整 PDF，也可編成 260 頁的純正文。源書不隨卷發行。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 366 頁。
 
-- [暖色閱讀 PDF](V137-Warm-Reading.pdf)
-- [白紙列印 PDF](V137-White-Print.pdf)
-- [可編輯 LaTeX](V137-Editable-LaTeX.zip)
-- [SHA-256](SHA256SUMS)
+- [V137-Full-Warm.pdf](V137-Full-Warm.pdf)
+- [V137-Full-White.pdf](V137-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V137-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本卷從有限形變到彈性邊值問題，再比較不可壓材料及變分法。新增非正交量測的相容性、兩種共轉率對閉合形變的不同結果、圓環彈性支承算例，以及逐點等容下的三維臨界比較。
+保留原 12 章、107 題四層、26 幅圖與四項原增補：非正交量測、共轉率與閉合形變、彈性支承圓環、逐點等容下的三維比較。此輪只恢復原模板，未改寫數學。連結所列修復版為完整卷，原歷史 ZIP 可重建的是原發行版，且不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v137/b08-audited-2026-12-16/README.md)
