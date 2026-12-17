@@ -1,10 +1,11 @@
-# V134《量子資訊》
+# V134 量子資訊 · ReadFlow R1
 
-第 1422–1429 章。暖色閱讀版與白紙列印版各 191 頁，收 76 題與 18 幅原創圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 209 頁。
 
-- [暖色閱讀 PDF](V134-Warm-Reading.pdf)
-- [白紙列印 PDF](V134-White-Print.pdf)
-- [可編輯 LaTeX](V134-Editable-LaTeX.zip)
-- [SHA-256](SHA256SUMS)
+- [V134-Full-Warm.pdf](V134-Full-Warm.pdf)
+- [V134-Full-White.pdf](V134-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V134-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-此版經獨立排版與數學驗收，包含五項補證與評分規準修訂。LaTeX ZIP 不含參考書原檔與審查資料。
+保留原八章、76 題四層、18 幅原圖、五項原補證與原評分規準，未改寫數學。Watrous 作者勘誤第 5、6 條（R056、R058）見新實頁 81；五項補證現位於實頁 19、57、91、118、140，A05 配分見實頁 209。原來源與使用限制仍適用，歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v134/b08-audited-2026-12-16/README.md)
