@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V110 — 鞅與隨機過程](archive/v110/b08-audited-2026-12-13/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -139,7 +141,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V107 · 有限代數與約束滿足 | 1162–1169 | B-08 edition with completed mathematical review | [Reading PDF, 357 pages](archive/v107/b08-audited-2026-12-13/V107-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v107/b08-audited-2026-12-13/README.md) |
 | V108 · 組合拓撲 | 1170–1177 | B-08 edition with completed mathematical review | [Reading PDF, 368 pages](archive/v108/b08-audited-2026-12-13/V108-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v108/b08-audited-2026-12-13/README.md) |
 | V109 · 機率論 | 1178–1189 | B-08 edition with completed mathematical review | [Reading PDF, 583 pages](archive/v109/b08-audited-2026-12-13/V109-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v109/b08-audited-2026-12-13/README.md) |
-| V110 · 鞅與隨機過程 | 1190–1197 | B-08 edition with completed mathematical review | [Reading PDF, 401 pages](archive/v110/b08-audited-2026-12-13/V110-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v110/b08-audited-2026-12-13/README.md) |
+| V110 · 鞅與隨機過程 | 1190–1197 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 462 pages](archive/v110/b08-audited-2026-12-13/V110-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v110/b08-audited-2026-12-13/README.md) |
 | V111 · 隨機分析與隨機微分方程 | 1198–1209 | B-08 edition with completed mathematical review | [Reading PDF, 588 pages](archive/v111/b08-audited-2026-12-13/V111-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v111/b08-audited-2026-12-13/README.md) |
 | V112 · 大偏差與集中 | 1210–1217 | B-08 edition with completed mathematical review | [Reading PDF, 407 pages](archive/v112/b08-audited-2026-12-14/V112-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v112/b08-audited-2026-12-14/README.md) |
 | V113 · 隨機矩陣與隨機譜 | 1218–1225 | B-08 edition with completed mathematical review | [Reading PDF, 422 pages](archive/v113/b08-audited-2026-12-14/V113-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v113/b08-audited-2026-12-14/README.md) |
