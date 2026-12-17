@@ -1,10 +1,13 @@
-# V109｜機率論
+# V109 機率論 / Probability Theory · ReadFlow R1
 
-第 1178–1189 章。閱讀版與白紙版各 583 頁，107 題、26 幅圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 667 頁。英文版暖底、白底各 735 頁。
 
-- [暖色閱讀 PDF](V109-Warm-Reading.pdf)
-- [白紙列印 PDF](V109-White-Print.pdf)
-- [可重編 LaTeX](V109-Editable-LaTeX.zip)
-- [SHA-256 校驗值](SHA256SUMS)
+- [V109-English-Full-Warm.pdf](V109-English-Full-Warm.pdf)
+- [V109-English-Full-White.pdf](V109-English-Full-White.pdf)
+- [V109-Warm-Reading.pdf](V109-Warm-Reading.pdf)
+- [V109-White-Print.pdf](V109-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V109-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-獨立排版與數學審查均已通過。修訂三個圖中的空心端點，以及末章的零分母情形和變異數極限條件。107 題題面未改，沿用原獨立盲解。B-08 從封存 LaTeX 在乾淨目錄重編，兩版 PDF 校驗值皆一致。
+第 1178–1189 章。英文完整保留 107 組分層題與 26 張原圖；核對 503 個原有定位、2,211 個有效內部跳轉，以及 14,691 段行內與 2,184 個獨立公式。保留已核中文版並列，不改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v109/b08-audited-2026-12-13/README.md)
