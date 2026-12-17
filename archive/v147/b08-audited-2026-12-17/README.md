@@ -1,10 +1,11 @@
-# V147《地球系統與地球物理模型》
+# V147 地球系統與地球物理模型 · ReadFlow R1
 
-第 1550–1561 章。暖底閱讀版與白底列印版各 355 頁，含 107 題、四層解題及 26 幅圖。可使用 LaTeX 原碼編譯 245 頁純讀版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 359 頁。
 
-- [暖底閱讀版](V147-Warm-Reading.pdf)
-- [白底列印版](V147-White-Print.pdf)
-- [LaTeX 原碼](V147-LaTeX.zip)
-- [SHA-256 檢查碼](SHA256SUMS)
+- [V147-Warm-Reading.pdf](V147-Warm-Reading.pdf)
+- [V147-White-Print.pdf](V147-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V147-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-解壓後依原碼包內 README 使用 Python 3、XeLaTeX 與所列字型套件離線重編。原碼包不附參考書原檔。
+第 1550–1561 章。保留 107 題的原題、四層解題及 26 幅原圖，核對 709 個原有具名定位、3,073 個內部跳轉和 157 個原外部來源位置。保留原勘誤；本分支不修改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v147/b08-audited-2026-12-17/README.md)
