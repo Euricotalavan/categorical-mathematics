@@ -1,12 +1,11 @@
-# V148｜數理經濟與社會選擇
+# V148 數理經濟與社會選擇 · ReadFlow R1
 
-第 1562–1569 章。暖底閱讀版與白底列印版各 **278 頁**，含 8 章、32 節、40 個證明節點、76 道習題及 18 張原創向量圖。原始碼也能重編 159 頁的純正文版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 281 頁。
 
-- [暖底閱讀 PDF](V148-Warm-Reading.pdf)
-- [白底列印 PDF](V148-White-Print.pdf)
-- [可編輯 LaTeX](V148-LaTeX.zip)
-- [SHA-256 檢查表](SHA256SUMS)
+- [V148-Warm-Reading.pdf](V148-Warm-Reading.pdf)
+- [V148-White-Print.pdf](V148-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V148-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-主題包括個人選擇、需求、均衡、社會排序、配對與福利。第 65 題的延伸說明區分「稟賦變動」與「稟賦價值變動」：在題設的正價格和偏好下，後者才會改變個人需求。原題與配分不變。
-
-LaTeX ZIP 含重編說明。不含引用書籍的掃描、原出版 PDF 或字型。發布前已通過獨立排版、離線重編、數學審查及最終復編。
+第 1562–1569 章。保留 76 道習題及 18 幅原圖，核對 498 個原有具名定位、68 個原書籤、3,138 個內部跳轉及 104 個外部來源位置。第 65 題的原勘誤保留；本分支不修改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v148/b08-audited-2026-12-17/README.md)
