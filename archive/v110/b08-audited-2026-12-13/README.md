@@ -1,12 +1,13 @@
-# V110《鞅與隨機過程》
+# V110 鞅與隨機過程 / Martingales and Stochastic Processes · ReadFlow R1
 
-第 1190–1197 章，75 題（題目、提示、詳解），18 幅圖。兩個 PDF 都是完整版，各 401 頁。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 462 頁。英文版暖底、白底各 531 頁。
 
-- [暖色閱讀版 PDF](V110-Warm-Reading.pdf)
-- [白紙列印版 PDF](V110-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V110-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V110-English-Full-Warm.pdf](V110-English-Full-Warm.pdf)
+- [V110-English-Full-White.pdf](V110-English-Full-White.pdf)
+- [V110-Warm-Reading.pdf](V110-Warm-Reading.pdf)
+- [V110-White-Print.pdf](V110-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V110-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-重建稿經獨立版面與數學審查通過。75 題獨立盲解已在閱覽作者答案前完成；終審以同一套題目的 75 份盲解對照未變更的題面，另核了正文、題解與圖。發布檔已由附上的 LaTeX 重新編譯，並與審查版本逐位元一致。
-
-閱讀時，可將 P04 的三個模態理解為含一個零衰減率的守恆模態。N030 的零機率分支以聯合質量等式理解；第 1197 章的分塊樣本取足以形成分塊的樣本量（\(N\ge m\)）。
+第 1190–1197 章。英文完整保留 75 組分層題、18 幅圖、351 個原有具名定位和 1,567 個有效內部跳轉。所有 16 個原圖數學負號均經實際字形核對。已核中文版並列；不改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v110/b08-audited-2026-12-13/README.md)
