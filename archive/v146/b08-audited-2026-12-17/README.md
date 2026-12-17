@@ -1,10 +1,11 @@
-# V146 · 天體力學與天體流體
+# V146 天體力學與天體流體 · ReadFlow R1
 
-第 1542–1549 章。暖底閱讀與白底列印完整版各 267 頁；源碼可離線編出各 169 頁純讀版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 264 頁。
 
-- [暖底閱讀 PDF](V146-Warm-Reading.pdf)
-- [白底列印 PDF](V146-White-Print.pdf)
-- [可編輯 LaTeX 原碼](V146-LaTeX.zip)
+- [V146-Warm-Reading.pdf](V146-Warm-Reading.pdf)
+- [V146-White-Print.pdf](V146-White-Print.pdf)
 - [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V146-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-包含 8 章、76 題及 18 張原創向量圖。已通過獨立版面、離線重編及數學終審；發行用 LaTeX 重新編譯所得四版 PDF，與驗收成品逐位一致。原碼包不附第三方書稿。
+第 1542–1549 章。保留 18 幅原圖及原勘誤，核對 571 個原具名定位、2,045 個內部跳轉和 65 個原外部來源位置。本分支不修改 main。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v146/b08-audited-2026-12-17/README.md)
