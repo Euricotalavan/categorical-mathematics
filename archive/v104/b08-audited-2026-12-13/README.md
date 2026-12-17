@@ -9,3 +9,7 @@
 - [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
 舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
+
+### 中文封面勘誤
+
+封面卷號改為第 104 卷；正文、圖、頁碼、跳轉及已發布的英文版均未改動。
