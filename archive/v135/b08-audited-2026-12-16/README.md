@@ -1,12 +1,11 @@
-# V135 · 經典與幾何力學
+# V135 經典與幾何力學 · ReadFlow R1
 
-第 1430–1441 章。暖色閱讀版與白紙列印版各 253 頁；可編輯 LaTeX 隨附。內容包含 107 道題與 26 幅圖。篇幅比本卷最初的工作估量精簡。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 276 頁。
 
-- [暖色閱讀 PDF](V135-Warm-Reading.pdf)
-- [白紙列印 PDF](V135-White-Print.pdf)
-- [可編輯 LaTeX](V135-Editable-LaTeX.zip)
-- [SHA-256](SHA256SUMS)
+- [V135-Full-Warm.pdf](V135-Full-Warm.pdf)
+- [V135-Full-White.pdf](V135-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V135-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本版修正評分總和與題外扣分，補明變分問題的路徑正則性，並區分中軸平衡的穩定性與指定軌道的入、出方向。107 題的題幹不變，獨立排版與數學複核對應同一修訂版。
-
-`SOURCE.sha256` 是現行 LaTeX 檔案的指紋；`materials/` 的作者歸屬表保留原始來源版本的沿革。參考書原檔不隨卷發行。
+保留原 12 章、107 題四層及 26 幅圖，未改寫數學。原 A01 評分說明（不因未作題目未詢問的虛功說明而扣分）見新實頁 264；正則變分路徑說明見 59；中間軸平衡與個別軌跡方向的區分見 168。歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v135/b08-audited-2026-12-16/README.md)
