@@ -1,10 +1,11 @@
-# MathForge V86：同倫、纖維化與穩定拓撲
+# V86｜同倫、纖維化與穩定拓撲
 
-第 942–953 章。從高階同倫與纖維化出發，經障礙理論和譜序列，進到穩定同倫與廣義上同調。卷末以一個明確的度數映射，比較低維穩定莖、整係數上同調與複 K 理論。
+第 942–953 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- `V86-Warm-Reading.pdf`：暖底閱讀版，適合螢幕。
-- `V86-White-Print.pdf`：白紙印刷版。兩版同為 180 × 252 mm、235 頁，頁碼與內部導覽相同。
-- `V86-Editable-LaTeX.zip`：可編輯 LaTeX 原始碼。解開後先讀 `V86-source/README.md`。
-- `SHA256SUMS`：在檔案所在目錄執行 `sha256sum -c SHA256SUMS`，可核對下載內容。
+- 中文：262 頁。[暖底閱讀版](V86-Warm-Reading.pdf) · [白底列印版](V86-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V86-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-正文後有 96 道章練習、6 個專題、5 組評量。每題可跳到提示與詳解，紙本也印有來回頁碼。參考書目在卷末；此處不附第三方原著、掃描或字型檔。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
