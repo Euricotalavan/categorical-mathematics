@@ -1,12 +1,15 @@
-# V112《大偏差與集中》
+# V112｜大偏差與集中
 
-第 1210–1217 章，75 題（題目、提示、詳解），18 幅圖。暖色閱讀版和白紙列印版都是完整版，各 407 頁。
+第 1210–1217 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀版 PDF](V112-Warm-Reading.pdf)
-- [白紙列印版 PDF](V112-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V112-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：465 頁。[暖底閱讀版](V112-Warm-Reading.pdf) · [白底列印版](V112-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V112-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-本版通過獨立版面與數學審查。75 題均在閱覽作者解答前完成獨立盲解；另核對正文、圖和引證。兩份 PDF 由附上的 LaTeX 重編，與審查版逐位元一致。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
 
-勘誤：第 215 頁 R036 的「定理 3.3 下方兩例」應讀作「定理 3.3 上方兩例」（Méliot 印刷第 44 頁）。原書頁碼、連結與正文證明不受影響。
+## 原版勘誤
+
+R036：本次重排 PDF 第 246 頁（印刷頁 234），Méliot 講義印刷第 44 頁的定理 3.3 引用中，「下方兩例」應讀作「上方兩例」。本次僅還原版面，PDF 正文保留原文。見[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v112/b08-audited-2026-12-14/README.md)。
