@@ -1,12 +1,11 @@
-# MathForge V93：度量幾何與空間收斂
+# V93｜度量幾何與空間收斂
 
-第 1014–1021 章。從度量空間裡的長度與測地線，走到曲率比較、Gromov–Hausdorff 收斂與極限空間；最後回到一個問題：空間變了，哪些幾何性質還留得住？
+第 1014–1021 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-暖讀版與白印版各 310 頁。共 75 項練習（64 道章習題、6 項跨章專題、5 份綜合評量），題面、提示與詳解可互跳，另有 18 幅原創向量圖。
+- 中文：335 頁。[暖底閱讀版](V93-Warm-Reading.pdf) · [白底列印版](V93-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V93-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-- [暖讀版](V93-Warm-Reading.pdf)
-- [白印版](V93-White-Print.pdf)
-- [可編輯 LaTeX](V93-Editable-LaTeX.zip)
-- [檔案校驗](SHA256SUMS)
-
-可用 `sha256sum -c SHA256SUMS` 核對。LaTeX 包內附重編說明，需 XeLaTeX 與 Noto TC 字型。另列書目、閱讀定位與作者連結，不隨本卷散布參考書全文。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
