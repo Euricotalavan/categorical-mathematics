@@ -1,14 +1,11 @@
-# V126《計算幾何》
+# V126 計算幾何 · ReadFlow R1
 
-- 第 1342–1349 章；暖色閱讀版與白紙列印版各 392 頁。
-- 75 題，附提示及詳解；18 幅原創圖。
-- 內容涵蓋平面細分、凸包、幾何交會、可靠的數值判斷、Voronoi 圖與三角剖分。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 439 頁。
 
-## 下載
+- [V126-Warm-Reading.pdf](V126-Warm-Reading.pdf)
+- [V126-White-Print.pdf](V126-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V126-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-- [暖色閱讀版](V126-Warm-Reading.pdf)
-- [白紙列印版](V126-White-Print.pdf)
-- [可編輯 LaTeX](V126-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
-
-數學與排版的獨立複審均已通過。LaTeX 不附第三方參考書或內部審查資料。
+原卷第 1342–1349 章、75 題、18 幅圖與原數學內容保留。原獨立審查範圍請見原發行說明。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v126/b08-audited-2026-12-15/README.md)
