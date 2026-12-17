@@ -1,10 +1,11 @@
 # V100｜結、鏈環與低維不變量
 
-第 1090–1097 章。暖底閱讀版、白底列印版各 352 頁；75 題、18 張原創向量圖。
+第 1090–1097 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖底閱讀 PDF](V100-Warm-Reading.pdf)
-- [白底列印 PDF](V100-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V100-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：332 頁。[暖底閱讀版](V100-Warm-Reading.pdf) · [白底列印版](V100-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V100-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-本版完成獨立版面及數學複核。75 份盲解在審閱教材解答前已封存；修訂未改題面及提示，因此沿用原獨立解，另複驗兩處解答。發行版在各自空目錄從封存 LaTeX 重編，暖白 PDF 均與通過審查的版本逐位元一致。原始碼含重編說明，不含第三方參考書原檔。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。

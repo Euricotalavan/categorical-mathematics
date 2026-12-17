@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V100 — 結、鏈環與低維不變量](archive/v100/b08-audited-2026-12-13/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -129,7 +131,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V97 · 複與 Kähler 幾何 | 1054–1065 | B-08 edition with completed mathematical review | [Reading PDF, 600 pages](archive/v97/b08-audited-2026-12-12/V97-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v97/b08-audited-2026-12-12/README.md) |
 | V98 · 整體分析與指標理論 | 1066–1077 | B-08 edition with completed mathematical review | [Reading PDF, 567 pages](archive/v98/b08-audited-2026-12-12/V98-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v98/b08-audited-2026-12-12/README.md) |
 | V99 · 曲面與三維流形 | 1078–1089 | B-08 edition with completed mathematical review | [Reading PDF, 535 pages](archive/v99/b08-audited-2026-12-12/V99-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v99/b08-audited-2026-12-12/README.md) |
-| V100 · 結、鏈環與低維不變量 | 1090–1097 | B-08 edition with completed mathematical review | [Reading PDF, 352 pages](archive/v100/b08-audited-2026-12-13/V100-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v100/b08-audited-2026-12-13/README.md) |
+| V100 · 結、鏈環與低維不變量 | 1090–1097 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 332 pages](archive/v100/b08-audited-2026-12-13/V100-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v100/b08-audited-2026-12-13/README.md) |
 | V101 · 四維流形入口 | 1098–1105 | B-08 edition with completed mathematical review | [Reading PDF, 360 pages](archive/v101/b08-audited-2026-12-13/V101-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v101/b08-audited-2026-12-13/README.md) |
 | V102 · 幾何測度論 | 1106–1117 | B-08 edition with completed mathematical review | [Reading PDF, 489 pages](archive/v102/b08-audited-2026-12-13/V102-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v102/b08-audited-2026-12-13/README.md) |
 | V103 · 枚舉、偏序與代數組合 | 1118–1129 | B-08 edition with completed mathematical review | [Reading PDF, 501 pages](archive/v103/b08-audited-2026-12-13/V103-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v103/b08-audited-2026-12-13/README.md) |
