@@ -1,15 +1,13 @@
-# V15 — Multivariable Analysis
+# V15｜Multivariable Analysis
 
-ReadFlow R1 audited edition · Chapters 195–207 · 65 sections · 209 PDF pages · 2026-11-27
+Chapters 195–207 · 209 pages · English warm reading edition
 
-- [Reading PDF](V15-B08-ReadFlow-R1.pdf)
-- [LaTeX source, dependencies, PDF, and audit](V15-B08-ReadFlow-R1-Source.zip)
-- [SHA-256 checksums](SHA256SUMS)
+- [ReadFlow R1 reading PDF](V15-B08-ReadFlow-R1.pdf)
 
-The volume develops multivariable differentiation, Riemann integration and change of variables, and Stokes’ theorem for manifolds with corners. It closes with the inverse and implicit function theorems in Banach spaces.
+The original V0 ReadFlow R1 page geometry was restored on 2026-12-17. Mathematical content, fonts and navigation were retained. The prior B08 package is preserved as a historical source, not the build input for this revised PDF.
 
-The independent B-07 review passed the revised source and this exact PDF after verifying all ten corrections. The source package contains the review and the locations of 529 core literature items. Five supporting items remain OPEN and 31 source entries remain UNKNOWN, including Shifrin’s full text.
+- [Historical B08 source / 舊版 B08 原始碼](V15-B08-ReadFlow-R1-Source.zip)
+- [SHA-256](SHA256SUMS)
+- [Original V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-## Rebuild
-
-From the extracted bundle, run `python3 book/verify.py`. In `book/`, run `python3 build.py --entry volume --clean` with XeLaTeX. The bundle’s README gives the additional flag for an unindexed TeX Live installation and records the independent rebuild comparison.
+舊版封包與發行記錄仍保留在 Git 歷史；上方 SHA-256 列出目前的下載檔。舊版來源 ZIP 不對應本次重排 PDF。
