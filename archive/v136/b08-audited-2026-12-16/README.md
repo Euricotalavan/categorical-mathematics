@@ -1,10 +1,11 @@
-# V136 · 可積系統
+# V136 可積系統 · ReadFlow R1
 
-第 1442–1449 章。暖色閱讀版與白紙列印版各 163 頁，含 76 題與 18 幅圖；附可編輯 LaTeX。本卷比原先估計精簡。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 176 頁。
 
-- [暖色閱讀 PDF](V136-Warm-Reading.pdf)
-- [白紙列印 PDF](V136-White-Print.pdf)
-- [可編輯 LaTeX](V136-Editable-LaTeX.zip)
-- [SHA-256](SHA256SUMS)
+- [V136-Full-Warm.pdf](V136-Full-Warm.pdf)
+- [V136-Full-White.pdf](V136-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V136-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本版釐清有限 Toda 鏈的逐粒速度、Lax 對與 KdV 相容條件，補上適用假設，並修正評分規準及補證頁碼。76 道題幹不變。原始參考書不隨卷發行。
+保留八章、76 題四層、18 幅原圖與正式版原有修訂：有限 Toda 鏈的逐粒速度、Lax 對及 KdV 相容條件與適用假設，並保留原評分規準。此輪只恢復原模板，不更動題幹或數學。歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v136/b08-audited-2026-12-16/README.md)
