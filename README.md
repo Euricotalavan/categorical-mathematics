@@ -20,6 +20,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V87 — 叢、分類空間與特徵類](archive/v87/b08-audited-2026-12-11/README.md)
 
+- [V89 — Riemann 幾何](archive/v89/b08-audited-2026-12-11/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.

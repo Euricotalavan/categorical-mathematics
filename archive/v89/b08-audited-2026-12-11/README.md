@@ -1,14 +1,11 @@
-# MathForge V89：Riemann 幾何
+# V89｜Riemann 幾何
 
-第 974–985 章。從度量、Levi-Civita 聯絡、平行搬運與曲率出發，依序處理測地線、完備性、切跡與共軛點，再用 Jacobi 場走到比較定理、子流形與整體定理。最後用圓球和實射影空間把局部與整體量放在同一個例子中對照。
+第 974–985 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-暖讀版與白印版各 389 頁，正文、印頁與跳轉相同。共 107 題：96 道章習題、6 個跨章專題、5 份綜合評量。題面、提示、詳解分開，可以先做題再跳看需要的層次。
+- 中文：388 頁。[暖底閱讀版](V89-Warm-Reading.pdf) · [白底列印版](V89-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V89-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-| 檔案 | 用途 |
-| --- | --- |
-| [V89-Warm-Reading.pdf](V89-Warm-Reading.pdf) | 淡暖底閱讀版 |
-| [V89-White-Print.pdf](V89-White-Print.pdf) | 白底印刷版 |
-| [V89-Editable-LaTeX.zip](V89-Editable-LaTeX.zip) | 兩版共用的可編輯 LaTeX，含原創向量圖與重編說明 |
-| [SHA256SUMS](SHA256SUMS) | 核對本目錄其餘四個檔案 |
-
-可執行 sha256sum -c SHA256SUMS 核對檔案。重編依內附 README；不同工具鏈或字型版本不保證產出相同的 PDF 位元。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
