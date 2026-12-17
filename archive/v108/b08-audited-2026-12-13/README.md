@@ -1,10 +1,13 @@
-# V108｜組合拓撲
+# V108 組合拓撲 / Combinatorial Topology · ReadFlow R1
 
-第 1170–1177 章。閱讀版與白紙版各 368 頁；75 題、18 幅圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 417 頁。英文版暖底、白底各 470 頁。
 
-- [暖色閱讀 PDF](V108-Warm-Reading.pdf)
-- [白紙列印 PDF](V108-White-Print.pdf)
-- [可重編 LaTeX](V108-Editable-LaTeX.zip)
-- [SHA-256 校驗值](SHA256SUMS)
+- [V108-Full-Warm.pdf](V108-Full-Warm.pdf)
+- [V108-Full-White.pdf](V108-Full-White.pdf)
+- [V108-EN-Full-Warm.pdf](V108-EN-Full-Warm.pdf)
+- [V108-EN-Full-White.pdf](V108-EN-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V108-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-B-06 獨立排版與 B-07 獨立數學複驗均通過。本版修正鏈長定義提示、錐的線段條件、半球換片敘述與色班條件。題面不變，沿用 75 題原獨立盲解，未宣稱重新盲解。B-08 從封存 LaTeX 在乾淨目錄重建，兩版 PDF 的 SHA-256 與封存版一致。
+Chapters 1170–1177, 75 complete problem/hint/solution sets and the 18 original figures. The original publisher's four recorded clarifications (chain length, cone segments, hemisphere patches, and color classes) are retained. The source problems did not change, and the historical review retained the 75 original independent solutions; no new blind solve is claimed by the historical note. No third-party reference texts are included.
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v108/b08-audited-2026-12-13/README.md)
