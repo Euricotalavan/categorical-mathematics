@@ -1,15 +1,13 @@
-# V106｜機率組合與譜圖論
+# V106 機率組合與譜圖論 / Probabilistic Combinatorics and Spectral Graph Theory · ReadFlow R1
 
-第 1150–1161 章。暖底閱讀版與白底列印版各 547 頁，收錄 107 題、26 張原創向量圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 623 頁。英文版暖底、白底各 719 頁。
 
-- [暖底閱讀 PDF](V106-Warm-Reading.pdf)
-- [白底列印 PDF](V106-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V106-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V106-Full-Warm.pdf](V106-Full-Warm.pdf)
+- [V106-Full-White.pdf](V106-Full-White.pdf)
+- [V106-EN-Full-Warm.pdf](V106-EN-Full-Warm.pdf)
+- [V106-EN-Full-White.pdf](V106-EN-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V106-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本卷通過獨立排版與數學審查。數學審核者先獨立解完 107 題，再核對教材與解答。雙版均由封存 LaTeX 在空目錄重編，與通過審查的 PDF 逐位元一致。原始碼附重編說明，不含參考書原檔。
-
-## 閱讀補註
-
-- 第 422 頁，第 1159 章第 3 個論證：「所有不等號都允許取等」指不等式以非嚴格符號書寫，不是聲稱每一步的等號都能取到。接下來給出更強的下界。
-- 第 349 頁第 1157 章的 L29 引用屬例題／習題的稱呼差異；不更動正文推論。
+Chapter 1150–1161, 107 complete problem/hint/solution sets and 26 original figures. Both English profiles retain the original mathematics and all original reference routes. Original p. 422 → English printed p. 552 (PDF p. 558), third argument in Chapter 1159: its inequality signs are non-strict; this does not assert that all equality cases occur. The argument then gives a stronger lower bound. Original p. 349 → English printed p. 456 (PDF p. 462): L29's example-versus-exercise terminology does not alter the argument. No third-party reference text is bundled.
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v106/b08-audited-2026-12-13/README.md)
