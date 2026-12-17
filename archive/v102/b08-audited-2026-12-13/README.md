@@ -1,12 +1,11 @@
 # V102｜幾何測度論
 
-第 1106–1117 章。暖底閱讀版與白底列印版各 489 頁，收錄 107 題與 26 張原創向量圖。
+第 1106–1117 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖底閱讀 PDF](V102-Warm-Reading.pdf)
-- [白底列印 PDF](V102-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V102-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：505 頁。[暖底閱讀版](V102-Warm-Reading.pdf) · [白底列印版](V102-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V102-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-兩版皆通過獨立排版與數學審查。審核者先獨立解完 107 題，再核對教材提示與解答。正式 PDF 從封存原始碼在空目錄重編，與審查通過的版本逐位元一致。原始碼包含重編說明，不附第三方參考書原檔。
-
-閱讀補註：第 16 頁的交替點列若要示範開集下界也可嚴格，開集取 \(\mathbb{R}\setminus\{0\}\)，不是 \((0,1)\)。第 371–372 頁的「並不是」與「側面不能省略」皆沿用該節前述的 \(k\ne0\) 條件。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
