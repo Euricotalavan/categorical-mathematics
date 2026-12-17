@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V115 — 粗糙路徑與低正則隨機分析](archive/v115/b08-audited-2026-12-14/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -144,7 +146,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V112 · 大偏差與集中 | 1210–1217 | B-08 edition with completed mathematical review | [Reading PDF, 407 pages](archive/v112/b08-audited-2026-12-14/V112-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v112/b08-audited-2026-12-14/README.md) |
 | V113 · 隨機矩陣與隨機譜 | 1218–1225 | B-08 edition with completed mathematical review | [Reading PDF, 422 pages](archive/v113/b08-audited-2026-12-14/V113-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v113/b08-audited-2026-12-14/README.md) |
 | V114 · 點過程與隨機幾何 | 1226–1233 | B-08 edition with completed mathematical review | [Reading PDF, 415 pages](archive/v114/b08-audited-2026-12-14/V114-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v114/b08-audited-2026-12-14/README.md) |
-| V115 · 粗糙路徑與低正則隨機分析 | 1234–1241 | B-08 edition with completed mathematical review | [Reading PDF, 422 pages](archive/v115/b08-audited-2026-12-14/V115-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v115/b08-audited-2026-12-14/README.md) |
+| V115 · 粗糙路徑與低正則隨機分析 | 1234–1241 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 495 pages](archive/v115/b08-audited-2026-12-14/V115-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v115/b08-audited-2026-12-14/README.md) |
 | V116 · 數理統計 | 1242–1253 | B-08 edition with completed mathematical review | [Reading PDF, 631 pages](archive/v116/b08-audited-2026-12-14/V116-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v116/b08-audited-2026-12-14/README.md) |
 | V117 · Bayesian 與非參數統計 | 1254–1261 | B-08 edition with completed mathematical review | [Reading PDF, 446 pages](archive/v117/b08-audited-2026-12-14/V117-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v117/b08-audited-2026-12-14/README.md) |
 | V118 · 高維統計與學習理論 | 1262–1273 | B-08 edition with completed mathematical review | [Reading PDF, 647 pages](archive/v118/b08-audited-2026-12-14/V118-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v118/b08-audited-2026-12-14/README.md) |
