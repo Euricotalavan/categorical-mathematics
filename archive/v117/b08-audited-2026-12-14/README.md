@@ -1,10 +1,13 @@
-# V117《Bayesian 與非參數統計》
+# V117｜Bayesian 與非參數統計
 
-第 1254–1261 章，75 題（題目、提示、詳解）及 18 幅圖。暖色閱讀版和白紙列印版都是完整版，各 446 頁。
+第 1254–1261 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀版 PDF](V117-Warm-Reading.pdf)
-- [白紙列印版 PDF](V117-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V117-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：522 頁。[暖底閱讀版](V117-Warm-Reading.pdf) · [白底列印版](V117-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V117-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-獨立排版與數學審查均通過。第二版補明四處數學條件：非負核的期望差、零偏差與零變異、奇數格點及單點格的邊界情形。75 題、提示及詳解皆未改，沿用先封存的獨立盲解。兩份 PDF 從隨附 LaTeX 重編，與審查版逐位元一致。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
+
+原發行已釐清四項數學條件，重排後分見 PDF 第 273 頁（非負核期望差）、252 頁（零偏差、零變異數）、380 頁（奇數網格）、483 頁（單元素格）。習題未改，沿用原版獨立盲解。見[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v117/b08-audited-2026-12-14/README.md)。
