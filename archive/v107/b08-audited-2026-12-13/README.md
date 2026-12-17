@@ -1,10 +1,13 @@
-# V107｜有限代數與約束滿足
+# V107 有限代數與約束滿足 / Finite Algebras and Constraint Satisfaction · ReadFlow R1
 
-第 1162–1169 章。閱讀版與白紙版各 357 頁；全卷 75 題、18 幅圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 389 頁。英文版暖底、白底各 452 頁。
 
-- [暖色閱讀 PDF](V107-Warm-Reading.pdf)
-- [白紙列印 PDF](V107-White-Print.pdf)
-- [可重編 LaTeX](V107-Editable-LaTeX.zip)
-- [SHA-256 校驗值](SHA256SUMS)
+- [V107-Full-Warm.pdf](V107-Full-Warm.pdf)
+- [V107-Full-White.pdf](V107-Full-White.pdf)
+- [V107-EN-Full-Warm.pdf](V107-EN-Full-Warm.pdf)
+- [V107-EN-Full-White.pdf](V107-EN-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V107-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-B-06 獨立排版複核與 B-07 獨立數學複核均通過。修訂版修正五個習題標題；五題重新盲解，其餘 70 題沿用未受改動的盲解證據。B-08 從封存 LaTeX 在乾淨工作目錄重建，雙版本 PDF 的 SHA-256 與封存版一致。
+Chapters 1162–1169, 75 complete problems/hints/solutions and all 18 original figures. The archived release independently re-solved the five exercises with corrected titles and retained the other 70 unaffected blind-review records. That is the historical publisher's review record. This ReadFlow R1 re-issue keeps the original exercise math and routes. No third-party reference texts are included.
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v107/b08-audited-2026-12-13/README.md)
