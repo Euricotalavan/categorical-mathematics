@@ -1,8 +1,11 @@
-# V138 流體數學｜第 1462–1473 章
+# V138 流體數學 · ReadFlow R1
 
-- 暖底閱讀 PDF、白底列印 PDF，各 244 頁。
-- 可編輯 LaTeX 源檔同時能重建兩個純正文版本（各 174 頁，含 4 頁索引）。
-- 107 題（96 章內、7 專題、4 評量），附提示、詳解和配分，及 26 張向量圖。
-- 先核對流量、渦度與動量，再比較自由界面、波動、邊界層及流體極限的適用條件。
-- 源檔包只含原創教材與建置說明，不含參考書原檔。
-- 兩項獨立驗收及從源檔重編均通過。可用 SHA256SUMS 核對本目錄三個下載檔。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 250 頁。
+
+- [V138-Full-Warm.pdf](V138-Full-Warm.pdf)
+- [V138-Full-White.pdf](V138-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V138-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
+
+保留 12 章、107 題四層、26 幅圖與全部原增補。此兩份為完整卷的原版 ReadFlow R1 重排，不是純正文版，沒有改寫數學。歷史 LaTeX 封包不含參考書原件。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v138/b08-audited-2026-12-16/README.md)
