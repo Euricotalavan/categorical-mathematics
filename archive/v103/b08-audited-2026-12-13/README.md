@@ -1,12 +1,19 @@
-# V103｜枚舉、偏序與代數組合
+# V103 枚舉、偏序與代數組合 · ReadFlow R1
 
-第 1118–1129 章。暖底閱讀版與白底列印版各 501 頁，收錄 107 題與 26 張原創向量圖。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 516 頁。英文版暖底、白底各 591 頁。
 
-- [暖底閱讀 PDF](V103-Warm-Reading.pdf)
-- [白底列印 PDF](V103-White-Print.pdf)
-- [可編輯的 LaTeX 原始碼](V103-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V103-Warm-Reading.pdf](V103-Warm-Reading.pdf)
+- [V103-White-Print.pdf](V103-White-Print.pdf)
+- [V103-ReadFlow-R1-English-Warm.pdf](V103-ReadFlow-R1-English-Warm.pdf)
+- [V103-ReadFlow-R1-English-Print.pdf](V103-ReadFlow-R1-English-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V103-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-兩版皆通過獨立排版與數學審查。數學審核者先獨立解完 107 題，再核對教材提示與解答。正式 PDF 由封存原始碼在空目錄重編，與審查通過的版本逐位元相同。原始碼附重編說明，不含第三方參考書原檔。
+## Reading clarifications (original printed folios)
 
-閱讀補註：第 76 頁的零常數條件是針對任意外級數；外式固定為多項式時不必一律要求。第 262 頁兩個比例在 n=2 時都是 1/2。第 299 頁反合成沿用零常數的前提。第 379 頁「空群」指空集的對稱群 S₀（有一個元素）。第 448 頁 P04 的相減求的是遺忘映射的核的分解，詳見第 492 頁。
+1. Page 76: The zero-constant-term requirement applies when the outer series is arbitrary. If the outer expression is a fixed polynomial, the requirement need not be imposed in every case.
+2. Page 262: Both proportions equal 1/2 when n=2.
+3. Page 299: Compositional inversion retains the zero-constant-term hypothesis.
+4. Page 379: “Empty group” means the symmetric group S₀ of the empty set, which has one element.
+5. Page 448: The subtraction in P04 finds the decomposition of the kernel of the forgetful map. See p. 492.
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v103/b08-audited-2026-12-13/README.md)
