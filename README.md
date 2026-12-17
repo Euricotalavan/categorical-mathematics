@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V125 — 演算法與複雜度](archive/v125/b08-audited-2026-12-14/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -154,7 +156,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V122 · 微分方程數值方法 | 1302–1313 | B-08 published edition (audited r3) | [Reading PDF, 641 pages](archive/v122/b08-audited-2026-12-14/V122-Warm-Reading.pdf) · [Print PDF](archive/v122/b08-audited-2026-12-14/V122-White-Print.pdf) · [LaTeX and checksums](archive/v122/b08-audited-2026-12-14/README.md) |
 | V123 · 隨機數值與不確定性 | 1314–1321 | B-08 published edition (audited r2) | [Reading PDF, 427 pages](archive/v123/b08-audited-2026-12-14/V123-Warm-Reading.pdf) · [Print PDF](archive/v123/b08-audited-2026-12-14/V123-White-Print.pdf) · [LaTeX and checksums](archive/v123/b08-audited-2026-12-14/README.md) |
 | V124 · 可計算分析與認證科學計算 | 1322–1329 | B-08 published edition (audited r2) | [Reading PDF, 414 pages](archive/v124/b08-audited-2026-12-14/V124-Warm-Reading.pdf) · [Print PDF](archive/v124/b08-audited-2026-12-14/V124-White-Print.pdf) · [LaTeX and checksums](archive/v124/b08-audited-2026-12-14/README.md) |
-| V125 · 演算法與複雜度 | 1330–1341 | B-08 published edition (audited r2) | [Reading PDF, 583 pages](archive/v125/b08-audited-2026-12-14/V125-Warm-Reading.pdf) · [Print PDF](archive/v125/b08-audited-2026-12-14/V125-White-Print.pdf) · [LaTeX and checksums](archive/v125/b08-audited-2026-12-14/README.md) |
+| V125 · 演算法與複雜度 | 1330–1341 | B-08 published edition (audited r2) | [Reading PDF, 655 pages](archive/v125/b08-audited-2026-12-14/V125-Warm-Reading.pdf) · [Print PDF](archive/v125/b08-audited-2026-12-14/V125-White-Print.pdf) · [LaTeX and checksums](archive/v125/b08-audited-2026-12-14/README.md) |
 | V126 · 計算幾何 | 1342–1349 | B-08 published edition (audited r2) | [Reading PDF, 392 pages](archive/v126/b08-audited-2026-12-15/V126-Warm-Reading.pdf) · [Print PDF](archive/v126/b08-audited-2026-12-15/V126-White-Print.pdf) · [LaTeX and checksums](archive/v126/b08-audited-2026-12-15/README.md) |
 | V127 · 凸與非線性最佳化 | 1350–1361 | B-08 published edition (audited r3) | [Reading PDF, 405 pages](archive/v127/b08-audited-2026-12-15/V127-Warm-Reading.pdf) · [Print PDF](archive/v127/b08-audited-2026-12-15/V127-White-Print.pdf) · [LaTeX and checksums](archive/v127/b08-audited-2026-12-15/README.md) |
 | V128 · 運籌、離散最佳化與網路 | 1362–1373 | B-08 published edition (audited r4) | [Reading PDF, 360 pages](archive/v128/b08-audited-2026-12-15/V128-Warm-Reading.pdf) · [Print PDF](archive/v128/b08-audited-2026-12-15/V128-White-Print.pdf) · [LaTeX and checksums](archive/v128/b08-audited-2026-12-15/README.md) |
