@@ -1,12 +1,11 @@
-# V149｜賽局與機制設計
+# V149 賽局與機制設計 · ReadFlow R1
 
-第 1570–1577 章。暖底閱讀版與白底列印版各 **314 頁**，含 8 章、32 節、40 個證明節點、76 道習題及 18 張原創圖。原始碼也能重編 190 頁的純正文版。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 310 頁。
 
-- [暖底閱讀 PDF](V149-Warm-Reading.pdf)
-- [白底列印 PDF](V149-White-Print.pdf)
-- [可編輯 LaTeX](V149-LaTeX.zip)
-- [SHA-256 檢查表](SHA256SUMS)
+- [V149-Warm-Reading.pdf](V149-Warm-Reading.pdf)
+- [V149-White-Print.pdf](V149-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V149-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-本卷從策略、均衡與資訊一路談到拍賣、公共決策與機制設計。遇到訊號形式或入場時序會改變答案的題目，詳解會交代採用的模型與前提。
-
-LaTeX ZIP 含重編說明，不含引用書籍的掃描、原出版 PDF 或字型。
+繁中完整暖底閱讀版與白底列印版，各 310 頁；第 1570–1577 章，76 題、18 張原圖。兩版皆使用原版 V0 ReadFlow R1。保留原版 LaTeX 封包為歷史來源；該舊封包不等同本次排版重建來源。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v149/b08-audited-2026-12-17/README.md)
