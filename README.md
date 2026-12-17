@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V106 — 機率組合與譜圖論](archive/v106/b08-audited-2026-12-13/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -135,7 +137,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V103 · 枚舉、偏序與代數組合 | 1118–1129 | B-08 edition with completed mathematical review | [Reading PDF, 501 pages](archive/v103/b08-audited-2026-12-13/V103-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v103/b08-audited-2026-12-13/README.md) |
 | V104 · 圖論、極值與 Ramsey | 1130–1141 | B-08 edition with completed mathematical review | [Reading PDF, 509 pages](archive/v104/b08-audited-2026-12-13/V104-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v104/b08-audited-2026-12-13/README.md) |
 | V105 · 擬陣、設計與有限幾何 | 1142–1149 | B-08 edition with completed mathematical review | [Reading PDF, 334 pages](archive/v105/b08-audited-2026-12-13/V105-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v105/b08-audited-2026-12-13/README.md) |
-| V106 · 機率組合與譜圖論 | 1150–1161 | B-08 edition with completed mathematical review | [Reading PDF, 547 pages](archive/v106/b08-audited-2026-12-13/V106-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v106/b08-audited-2026-12-13/README.md) |
+| V106 · 機率組合與譜圖論 | 1150–1161 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 623 pages](archive/v106/b08-audited-2026-12-13/V106-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v106/b08-audited-2026-12-13/README.md) |
 | V107 · 有限代數與約束滿足 | 1162–1169 | B-08 edition with completed mathematical review | [Reading PDF, 357 pages](archive/v107/b08-audited-2026-12-13/V107-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v107/b08-audited-2026-12-13/README.md) |
 | V108 · 組合拓撲 | 1170–1177 | B-08 edition with completed mathematical review | [Reading PDF, 368 pages](archive/v108/b08-audited-2026-12-13/V108-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v108/b08-audited-2026-12-13/README.md) |
 | V109 · 機率論 | 1178–1189 | B-08 edition with completed mathematical review | [Reading PDF, 583 pages](archive/v109/b08-audited-2026-12-13/V109-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v109/b08-audited-2026-12-13/README.md) |
