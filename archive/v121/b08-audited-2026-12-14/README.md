@@ -1,10 +1,17 @@
-# V121《數值分析與數值代數》
+# V121｜數值分析與數值代數
 
-第 1290–1301 章，107 題（題目、提示、詳解）及 26 幅圖。暖色閱讀版和白紙列印版都是完整版，各 630 頁。
+第 1290–1301 章，107 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
-- [暖色閱讀版 PDF](V121-Warm-Reading.pdf)
-- [白紙列印版 PDF](V121-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V121-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- 中文：728 頁。[暖底閱讀版](V121-Warm-Reading.pdf) · [白底列印版](V121-White-Print.pdf)
+- 英譯版仍在驗證，未發布。
+- [歷史 B08 原始碼](V121-Editable-LaTeX.zip)
+- [SHA-256](SHA256SUMS)
+- [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
 
-獨立排版與數學審查均通過。退修版釐清固定樣本的最大改變、修正自伴矩陣圖的三格標示、二進指數、插值比較的誤差假設及一處書引節號。107 道題的題面與提示均保留，僅更正其中一道詳解。隨附的 LaTeX 不含第三方參考書或內部審查資料。
+舊版封包和發行記錄仍保留在 Git 歷史；舊版來源 ZIP 不對應本次重排 PDF。
+
+### 原修訂版對照
+
+正式修訂的 PDF 頁次（原版 → 修復版）：固定樣本最大值 93 → 107；自伴圖 F1299.2 三處標記 498 → 574；二進位指數例題 31 → 35；插值誤差假設 344 → 393。原發行說明另外記載一處引文及一題修正，但未列識別；修復版原樣保留引文及修訂版解答，不另推定頁次。
+
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v121/b08-audited-2026-12-14/README.md)。

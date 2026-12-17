@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V121 — 數值分析與數值代數](archive/v121/b08-audited-2026-12-14/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -150,7 +152,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V118 · 高維統計與學習理論 | 1262–1273 | B-08 edition with completed mathematical review | [Reading PDF, 647 pages](archive/v118/b08-audited-2026-12-14/V118-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v118/b08-audited-2026-12-14/README.md) |
 | V119 · 因果推論與實驗設計 | 1274–1281 | B-08 published edition (audited r2) | [Reading PDF, 438 pages](archive/v119/b08-audited-2026-12-14/V119-Warm-Reading.pdf) · [Print PDF](archive/v119/b08-audited-2026-12-14/V119-White-Print.pdf) · [LaTeX and checksums](archive/v119/b08-audited-2026-12-14/README.md) |
 | V120 · 時間序列與相依資料 | 1282–1289 | B-08 published edition (audited r2) | [Reading PDF, 454 pages](archive/v120/b08-audited-2026-12-14/V120-Warm-Reading.pdf) · [Print PDF](archive/v120/b08-audited-2026-12-14/V120-White-Print.pdf) · [LaTeX and checksums](archive/v120/b08-audited-2026-12-14/README.md) |
-| V121 · 數值分析與數值代數 | 1290–1301 | B-08 published edition (audited r2) | [Reading PDF, 630 pages](archive/v121/b08-audited-2026-12-14/V121-Warm-Reading.pdf) · [Print PDF](archive/v121/b08-audited-2026-12-14/V121-White-Print.pdf) · [LaTeX and checksums](archive/v121/b08-audited-2026-12-14/README.md) |
+| V121 · 數值分析與數值代數 | 1290–1301 | B-08 published edition (audited r2) | [Reading PDF, 728 pages](archive/v121/b08-audited-2026-12-14/V121-Warm-Reading.pdf) · [Print PDF](archive/v121/b08-audited-2026-12-14/V121-White-Print.pdf) · [LaTeX and checksums](archive/v121/b08-audited-2026-12-14/README.md) |
 | V122 · 微分方程數值方法 | 1302–1313 | B-08 published edition (audited r3) | [Reading PDF, 641 pages](archive/v122/b08-audited-2026-12-14/V122-Warm-Reading.pdf) · [Print PDF](archive/v122/b08-audited-2026-12-14/V122-White-Print.pdf) · [LaTeX and checksums](archive/v122/b08-audited-2026-12-14/README.md) |
 | V123 · 隨機數值與不確定性 | 1314–1321 | B-08 published edition (audited r2) | [Reading PDF, 427 pages](archive/v123/b08-audited-2026-12-14/V123-Warm-Reading.pdf) · [Print PDF](archive/v123/b08-audited-2026-12-14/V123-White-Print.pdf) · [LaTeX and checksums](archive/v123/b08-audited-2026-12-14/README.md) |
 | V124 · 可計算分析與認證科學計算 | 1322–1329 | B-08 published edition (audited r2) | [Reading PDF, 414 pages](archive/v124/b08-audited-2026-12-14/V124-Warm-Reading.pdf) · [Print PDF](archive/v124/b08-audited-2026-12-14/V124-White-Print.pdf) · [LaTeX and checksums](archive/v124/b08-audited-2026-12-14/README.md) |
