@@ -1,14 +1,11 @@
-# V127｜凸與非線性最佳化
+# V127 凸與非線性最佳化 · ReadFlow R1
 
-第 1350–1361 章。從凸集合、分離、凸函數與次微分，走到線性規劃、對偶與 KKT，再比較非線性條件、投影次梯度、牛頓法與內點法。區分可行、最優、誤差與收斂，並用可算例題檢查假設的邊界。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 451 頁。
 
-| 文件 | 規格 |
-| --- | --- |
-| [暖色閱讀 PDF](V127-Warm-Reading.pdf) | 405 頁 |
-| [白紙列印 PDF](V127-White-Print.pdf) | 405 頁 |
-| [可編輯 LaTeX](V127-Editable-LaTeX.zip) | 原創正文、三層練習與向量圖；可重編暖／白、全／純正文 |
-| [SHA-256 校驗值](SHA256SUMS) | 三份交付檔 |
+- [V127-Warm-Reading.pdf](V127-Warm-Reading.pdf)
+- [V127-White-Print.pdf](V127-White-Print.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V127-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-107 題各分題面、提示、解答，共 26 圖。附出典定位，未附外部文獻原檔。
-
-B-08：r3 經獨立排版重編與數學複核。數學回合先完成 107 題獨立解題，再比對稿件。r3 沿用逐字未改的 106 題紀錄，另重算一題題面用語修正；沒有將差分複核稱為新盲解。發行端自乾淨原始碼重新建置暖白 PDF，與簽核本逐位元一致。
+原 r3 版先獨立盲解 107 題；修正一道題的敘述後，沿用未變的 106 題盲解並重解該題，並非另一次全卷盲審。原發行說明沒有標出修訂題號。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v127/b08-audited-2026-12-15/README.md)
