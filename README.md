@@ -34,6 +34,8 @@ The original V0 ReadFlow R1 layout has been restored for these volumes. Existing
 
 - [V95 — 幾何變分與幾何分析](archive/v95/b08-audited-2026-12-12/README.md)
 
+- [V97 — 複與 Kähler 幾何](archive/v97/b08-audited-2026-12-12/README.md)
+
 ## Adopted unified layout template
 
 The owner has formally adopted **ReadFlow R1, as implemented in the V0 R1 source package, as the unified layout template for subsequent volumes**. It is no longer an experimental or candidate template. See [the template adoption record](archive/v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md) for the fixed implementation and historical-status clarification.
@@ -126,7 +128,7 @@ Template adoption is separate from textbook acceptance: V0 remains pending its i
 | V79 · Schemes, Sheaves, and Cohomology | 866–877 | B-08 edition with completed mathematical review | [Reading PDF, 151 pages](archive/v79/b08-audited-2026-12-10/V79-B08-ReadFlow-R1.pdf) · [LaTeX and checksums](archive/v79/b08-audited-2026-12-10/README.md) |
 | V95 · 幾何變分與幾何分析 | 1030–1041 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 514 pages](archive/v95/b08-audited-2026-12-12/V95-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v95/b08-audited-2026-12-12/README.md) |
 | V96 · 辛與接觸幾何 | 1042–1053 | B-08 edition with completed mathematical review | [Reading PDF, 570 pages](archive/v96/b08-audited-2026-12-12/V96-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v96/b08-audited-2026-12-12/README.md) |
-| V97 · 複與 Kähler 幾何 | 1054–1065 | B-08 edition with completed mathematical review | [Reading PDF, 600 pages](archive/v97/b08-audited-2026-12-12/V97-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v97/b08-audited-2026-12-12/README.md) |
+| V97 · 複與 Kähler 幾何 | 1054–1065 | ReadFlow R1 restored; historical B-08 source retained | [Reading PDF, 580 pages](archive/v97/b08-audited-2026-12-12/V97-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v97/b08-audited-2026-12-12/README.md) |
 | V98 · 整體分析與指標理論 | 1066–1077 | B-08 edition with completed mathematical review | [Reading PDF, 567 pages](archive/v98/b08-audited-2026-12-12/V98-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v98/b08-audited-2026-12-12/README.md) |
 | V99 · 曲面與三維流形 | 1078–1089 | B-08 edition with completed mathematical review | [Reading PDF, 535 pages](archive/v99/b08-audited-2026-12-12/V99-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v99/b08-audited-2026-12-12/README.md) |
 | V100 · 結、鏈環與低維不變量 | 1090–1097 | B-08 edition with completed mathematical review | [Reading PDF, 352 pages](archive/v100/b08-audited-2026-12-13/V100-Warm-Reading.pdf) · [White print, LaTeX and checksums](archive/v100/b08-audited-2026-12-13/README.md) |
