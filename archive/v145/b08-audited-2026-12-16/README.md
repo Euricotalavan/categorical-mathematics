@@ -9,3 +9,13 @@
 
 第 1530–1541 章。保留 26 幅原圖及原勘誤，核對 577 個具名定位、921 個內部跳轉和 140 個原有外部來源位置；本分支不修改 main。
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v145/b08-audited-2026-12-16/README.md)
+
+## English edition · ReadFlow R1
+
+The two complete 453-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+Both editions preserve the complete original material, including the 107 exercises with four layers and full written solutions and all 26 vector diagrams. Label-only copyfit corrected three overlaps without changing diagram data, curves, coordinates of the objects depicted, or captions.
+
+- [Warm reading PDF](V145-English-Full-Warm.pdf)
+- [White print PDF](V145-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
