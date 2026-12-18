@@ -15,3 +15,11 @@
 PDF 頁次（原版 → 修復版）：區間覆蓋掃描的起段 172 → 201；二進位精度例 163 → 190；機率相乘的條件 361 → 421；顯示取整／誤差界 258／260 → 301／303。
 
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v124/b08-audited-2026-12-14/README.md)。
+
+## English edition · ReadFlow R1
+
+The two complete 551-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+- [Warm reading PDF](V124-English-Full-Warm.pdf)
+- [White print PDF](V124-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
