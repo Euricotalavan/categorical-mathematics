@@ -9,3 +9,13 @@
 
 保留 12 章、107 題四層、26 幅圖與全部原增補。此兩份為完整卷的原版 ReadFlow R1 重排，不是純正文版，沒有改寫數學。歷史 LaTeX 封包不含參考書原件。
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v138/b08-audited-2026-12-16/README.md)
+
+## English edition · ReadFlow R1
+
+The two complete 307-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+The original H07 reference printed as (7.16a) points to the displayed propagator equation (7.6a). The wording of the original reference is preserved.
+
+- [Warm reading PDF](V138-English-Full-Warm.pdf)
+- [White print PDF](V138-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
