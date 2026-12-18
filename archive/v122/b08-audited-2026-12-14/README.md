@@ -15,3 +15,11 @@
 PDF 頁次（原版 → 修復版）：有限元素梯度欄順序與非對稱例子 383／384 → 447／448；文獻回引 R021：113 → 130；R043：228／236／243 → 265／275／284。原發行說明未指名調整標記間距的圖；修復版保留已發行的 26 幅圖與 173 處卷內引文，不推定其圖號。
 
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v122/b08-audited-2026-12-14/README.md)。
+
+## English edition · ReadFlow R1
+
+Both complete 850-page PDFs use the exact adopted V0 ReadFlow R1 layout. The English text, all navigation, source links, and each figure were checked against the original. The Chinese files above are unchanged.
+
+- [Warm reading PDF](V122-English-Full-Warm.pdf)
+- [White print PDF](V122-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
