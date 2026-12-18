@@ -9,3 +9,11 @@
 
 原 SOURCES.md 的四處來源註記對照（原 PDF 頁 → 修復版 PDF 頁）：R036 71 → 89，R077 145 → 179，R106 178 → 218，R117 192 → 235。
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v128/b08-audited-2026-12-15/README.md)
+
+## English edition · ReadFlow R1
+
+The two complete 442-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+- [Warm reading PDF](V128-English-Full-Warm.pdf)
+- [White print PDF](V128-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
