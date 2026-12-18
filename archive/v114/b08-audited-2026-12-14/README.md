@@ -1,12 +1,13 @@
-# V114《點過程與隨機幾何》
+# V114 點過程與隨機幾何 / Point Processes and Stochastic Geometry · ReadFlow R1
 
-第 1226–1233 章，75 題（題目、提示、詳解）及 18 幅圖。暖色閱讀版與白紙列印版都是完整版，各 415 頁。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 481 頁。英文版暖底、白底各 539 頁。
 
-- [暖色閱讀版 PDF](V114-Warm-Reading.pdf)
-- [白紙列印版 PDF](V114-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V114-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V114-Warm-Reading.pdf](V114-Warm-Reading.pdf)
+- [V114-White-Print.pdf](V114-White-Print.pdf)
+- [V114-English-Full-Warm.pdf](V114-English-Full-Warm.pdf)
+- [V114-English-Full-White.pdf](V114-English-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V114-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-已通過獨立排版與數學審查，75 題均有獨立盲解。兩份 PDF 以附上的 LaTeX 重編，與審查版逐位元一致。
-
-三處閱讀釐清：第 56 頁 N003 的「在其上」指區間 [0,1]；第 310 頁 N043 的「這類路」指所有長度為 k 的自避路；第 290 頁的半徑上包絡在第 276 頁所述的共同滿機率事件上成立。
+原版 ReadFlow R1 英文暖底與白底各 539 頁，繁中各 481 頁。保留 75 組題目、提示、解答，18 張原圖與 88 條帶頁碼的來源連結。英文保留 N003 兩處 [0,1]、N043 固定長度的所有自避路，以及半徑上界和樣本比較共用的機率一事件。第 1227 章有一處積分上下標的編譯括號修正，公式的數學內容與歷史來源不變。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v114/b08-audited-2026-12-14/README.md)
