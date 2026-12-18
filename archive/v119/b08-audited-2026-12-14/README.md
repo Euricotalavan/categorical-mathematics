@@ -3,7 +3,7 @@
 第 1274–1281 章，75 題（題目、提示、詳解）。依正式核定的 V0 ReadFlow R1 原版重排，未改寫數學內容。
 
 - 中文：509 頁。[暖底閱讀版](V119-Warm-Reading.pdf) · [白底列印版](V119-White-Print.pdf)
-- 英譯版仍在驗證，未發布。
+- English: 588 pages. [Warm reading edition](V119-English-Full-Warm.pdf) · [White print edition](V119-English-Full-White.pdf)
 - [歷史 B08 原始碼](V119-Editable-LaTeX.zip)
 - [SHA-256](SHA256SUMS)
 - [V0 ReadFlow R1 adoption record](../../v0/readflow-r1-editorial-2026-11-17/TEMPLATE-ADOPTION.md)
