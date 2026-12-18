@@ -1,0 +1,11 @@
+\Prose{\textbf{Editorial replacement.} This finite knapsack illustrates why a profit column can be reachable but infeasible.}
+\Prose{Let the capacity be $7$. Use items with (weight, scaled profit) pairs $(2,3)$, $(3,4)$, and $(5,6)$. Each item may be chosen at most once.}
+\Prose{Let $D(q)$ be the least weight of a subset with scaled profit exactly $q$. If no subset attains $q$, set $D(q)=+\infty$.}
+\Prose{Each scaled profit-to-weight ratio is at most $3/2$. Thus a feasible subset's integer profit is bounded by $\lfloor 7\cdot(3/2)\rfloor=10$.}
+\Prose{We retain only columns $0$ through $10$. All scaled profits are nonnegative, so every partial subset of a feasible final subset stays within this range.}
+\Prose{The empty set gives $D(0)=0$. The three singletons give $D(3)=2$, $D(4)=3$, and $D(6)=5$.}
+\Prose{The three pairs give $D(7)=5$, $D(9)=7$, and $D(10)=8$. The singletons and pairs give all positive reachable columns up to 10.}
+\Prose{The only subset not yet counted uses all three items. Its profit is $13$ and its weight is $10$, so it is outside the retained range and infeasible.}
+\Prose{Column $10$ is reachable but its minimum weight is $8>7$. By contrast, column $9$ has minimum weight $7$ and is feasible.}
+\Prose{The best feasible scaled profit is therefore $9$, attained by the first and third items.}
+\Prose{The profit cap limits the columns worth keeping. The independent weight test determines which of those columns are feasible.}

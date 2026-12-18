@@ -13,3 +13,14 @@
 107 題、26 幅圖與原公式完整保留。原獨立審查範圍請見下列原發行說明；未新增或改寫勘誤。
 
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v125/b08-audited-2026-12-14/README.md)。
+
+## English edition · ReadFlow R1
+
+The two 759-page English editions use the exact adopted V0 ReadFlow R1 template. The translation was independently checked outside the one authorized replacement. The Chinese PDFs and original source archive are unchanged.
+
+**Editorial replacement, Chapter 1340 (printed pages 636–637).** A single passage was replaced with an independently verified, self-contained 0–1 knapsack example about reachable profit columns versus feasible weights. The new example is explicitly marked in both PDFs. No program-specific procedure is needed.
+
+- [Warm reading PDF](V125-English-Full-Warm.pdf)
+- [White print PDF](V125-English-Full-White.pdf)
+- [LaTeX source of the replacement example](V125-English-Worked-Example.tex)
+- [SHA-256 checksums](SHA256SUMS)
