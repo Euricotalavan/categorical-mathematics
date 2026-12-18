@@ -1,10 +1,13 @@
-# V116《數理統計》
+# V116 數理統計 / Mathematical Statistics · ReadFlow R1
 
-第 1242–1253 章，107 題（題目、提示、詳解）及 26 幅圖。暖色閱讀版和白紙列印版都是完整版，各 631 頁。
+已恢復原版 V0 ReadFlow R1。中文版暖底、白底各 738 頁。英文版暖底、白底各 821 頁。
 
-- [暖色閱讀版 PDF](V116-Warm-Reading.pdf)
-- [白紙列印版 PDF](V116-White-Print.pdf)
-- [可編輯 LaTeX 原始碼](V116-Editable-LaTeX.zip)
-- [SHA-256 校驗碼](SHA256SUMS)
+- [V116-Warm-Reading.pdf](V116-Warm-Reading.pdf)
+- [V116-White-Print.pdf](V116-White-Print.pdf)
+- [V116-English-Full-Warm.pdf](V116-English-Full-Warm.pdf)
+- [V116-English-Full-White.pdf](V116-English-Full-White.pdf)
+- [SHA-256 校驗](SHA256SUMS)
+- [歷史 LaTeX 封包](V116-Editable-LaTeX.zip)：原發行版來源，保留供查核，不是新排版 PDF 的重編封包。
 
-獨立排版與數學審查均通過。這次修正三處正文：共同支撐與平方可積上界的區別、嚴格變異數不等式的條件，以及分組平均數中位數的集中中心。題目、提示及詳解未改，107 題沿用初版封存的獨立盲解。隨附 LaTeX 從空目錄重編出的雙版 PDF 與審查版逐位元一致。
+英文全卷第 1242–1253 章，保留 107 組題目、提示與詳解、26 張向量圖及 129 條原書目連結。保留原發行校正：正變異數是嚴格比較的前提；共同支撐不能取代微分支配條件；分組平均數中位數集中於母體平均。暖底、白底各三次冷編譯及獨立實體驗收。
+[原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v116/b08-audited-2026-12-14/README.md)
