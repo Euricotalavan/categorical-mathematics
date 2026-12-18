@@ -9,3 +9,11 @@
 
 保留原 12 章、107 題四層、26 幅圖與四項原增補：非正交量測、共轉率與閉合形變、彈性支承圓環、逐點等容下的三維比較。此輪只恢復原模板，未改寫數學。連結所列修復版為完整卷，原歷史 ZIP 可重建的是原發行版，且不含參考書原件。
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v137/b08-audited-2026-12-16/README.md)
+
+## English edition · ReadFlow R1
+
+The two complete 438-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+- [Warm reading PDF](V137-English-Full-Warm.pdf)
+- [White print PDF](V137-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
