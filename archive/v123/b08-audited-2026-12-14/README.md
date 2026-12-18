@@ -15,3 +15,11 @@
 PDF 頁次（原版 → 修復版）：機率收斂與均方收斂 125 → 143；跨步條件正交及不依賴面積獨立性的正交性 134／186 → 154／216；R091 Algorithm 4.12 回引 385 → 452。已發行的 75 題、18 幅圖及 130 處卷內引文原樣保留。
 
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v123/b08-audited-2026-12-14/README.md)。
+
+## English edition · ReadFlow R1
+
+Both complete 566-page PDFs use the exact adopted V0 ReadFlow R1 layout. The English text, all navigation, source links, and each figure were checked against the original. The Chinese files above are unchanged.
+
+- [Warm reading PDF](V123-English-Full-Warm.pdf)
+- [White print PDF](V123-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
