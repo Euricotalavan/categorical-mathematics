@@ -9,3 +9,11 @@
 
 保留八章、76 題四層、18 幅原圖與正式版原有修訂：有限 Toda 鏈的逐粒速度、Lax 對及 KdV 相容條件與適用假設，並保留原評分規準。此輪只恢復原模板，不更動題幹或數學。歷史 LaTeX 封包不含參考書原件。
 [原發行說明](https://github.com/Euricotalavan/categorical-mathematics/blob/1abba1438cb5e942fe94a0f123218e31e03435e1/archive/v136/b08-audited-2026-12-16/README.md)
+
+## English edition · ReadFlow R1
+
+The two complete 219-page editions were independently checked against the original sources and use the exact adopted V0 ReadFlow R1 template. The Chinese PDFs and original source are unchanged.
+
+- [Warm reading PDF](V136-English-Full-Warm.pdf)
+- [White print PDF](V136-English-Full-White.pdf)
+- [SHA-256 checksums](SHA256SUMS)
