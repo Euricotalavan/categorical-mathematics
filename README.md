@@ -2,6 +2,33 @@
 
 Source files and PDFs for the Categorical Mathematics series. **Editorial candidates and archived volumes are not unconditional mathematical/publication acceptances.**
 
+## English editions: V149–V161
+
+Warm PDFs are for reading on screen; white PDFs are for print. These links distinguish the original English releases and the separately released companions. The previous reading table and Chinese editions are unchanged.
+
+| Volume | Pages per edition | PDFs and source |
+| :-- | --: | :-- |
+| V149 · Game Theory and Mechanism Design | 322 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/11d357c3574d71db5160b8ebc5e556b1d12cdbc9/archive/v149/b08-audited-2026-12-17) |
+| V150 · Financial, Risk, and Insurance Mathematics | 246 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/91f2750fb3ad3c495511f5e6b31385a95c6ca541/archive/v150/b08-audited-2026-12-18) |
+| V154 · Social Networks and Group Interaction | 113 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/dd62b24ce5d5725e191c482f004dd053d750e0fa/archive/v154/b08-audited-2026-12-19) |
+| V155 · History, Philosophy, and the Reading of Mathematical Sources | 116 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/1be005855583ad0f0b5866331ba53cfe7372369b/archive/v155/b08-audited-2026-12-19) |
+| V156 · Mathematical Modeling, Proof Writing, and Teaching Design | 134 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/95b709dd1d7589ad3d0c84b25bcc4619fd8ac595/archive/v156/b08-audited-2026-12-19) |
+| V157 · Higher Categories and Homotopy Coherence | 205 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/68cec6c62de253f734b117348eb9afda04969f94/archive/v157/b08-audited-2026-12-19) |
+| V158 · Complex Analytic Spaces and Coherent Sheaves | 118 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/e4779a41f391a7fc40322c932aa7eda6e040e833/archive/v158/b08-audited-2026-12-19) |
+| V159 · Geometric Flows | 166 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/cef84302b8041abf949c05ac5caa82dd347fd336/archive/v159/b08-audited-2026-12-19) |
+| V160 · Functional and Geometric Data Statistics | 183 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/b291231def2171939c26327060cd7b750a784b6c/archive/v160/b08-audited-2026-12-19) |
+| V161 · Mathematical Introduction to Quantum Field Theory | 253 | [Download files](archive/v161/b08-audited-2026-12-19) |
+
+### Separate English companions
+
+These standalone pure-mathematics companions do not replace the corresponding full catalog volumes.
+
+| Volume | Pages per edition | PDFs and source |
+| :-- | --: | :-- |
+| V151 · Flows, Finite States, and Fixed Graphs | 146 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/224bbacb4eaa720fe709fd4479253f7ecde89378/archive/v151/b08-audited-2026-12-18) |
+| V152 · Heat, Modes, and Scales | 226 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/a9503a49833bf8be2bee7c174df820e7c4bb4ec9/archive/v152/b08-audited-2026-12-18) |
+| V153 · Words, Trees, and Finite Observations | 130 | [Download files](https://github.com/Euricotalavan/categorical-mathematics/tree/d08012f85e84667f749b351e52a5916efadb451b/archive/v153/b08-audited-2026-12-19) |
+
 ## ReadFlow R1 restorations
 
 The original V0 ReadFlow R1 layout has been restored for these volumes. Existing download URLs now serve the restored PDFs; historical versions are available in Git history. English editions are listed separately alongside their Chinese editions where available.
